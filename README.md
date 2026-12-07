@@ -1,0 +1,53 @@
+# Employee HR Policy Guide (P14) — Conversational AI (AIMLCZG521)
+
+**Course:** Conversational AI (`S1-26_AIMLCZG521`) — Assignment 1 (Phase I)  
+**Group ID:** Group 75  
+**Allotted Project:** **P14 — Employee HR Policy Guide**  
+**Project Calculation:** `((5258 + 5771 + 5301 + 5633) mod 50) + 1 = (21963 mod 50) + 1 = 13 + 1 = 14`
+
+---
+
+## 1. Project Purpose & Scope
+
+The **Employee HR Policy Guide** is a stateful, citation-grounded conversational assistant that helps employees query company leave, benefits, and work-arrangement policies.
+
+### Syllabus Alignment (L1–L8 Only)
+* **L1–L3 (Core Dialogue & Output Control):** Multi-turn dialogue management, intent/scope gating, structured prompt constraints, and safe refusal fallbacks when policies are absent.
+* **L6 (Semantic Retrieval):** Chunking synthetic HR policy Markdown documents with explicit section metadata (`doc_name`, `section_id`, `section_title`) and retrieving top-$k$ passages via vector embeddings.
+* **L7–L8 (Grounded RAG & Multi-Turn Context):** Resolving follow-up questions using conversation history (e.g., *"What about carry-forward for that?"*) and generating answers strictly grounded in retrieved policy excerpts with verifiable section citations.
+
+> **Strict Phase I Exclusion:** Phase II features (role-aware permissions, policy-change tracking, L9–L16 governance/multi-agent pipelines) are **out of scope** and must not be implemented in Phase I.
+
+---
+
+## 2. System Architecture & Data Flow
+
+```text
+[User Query + Session ID]
+          │
+          ▼
+┌───────────────────────────────┐
+│  1. UI / API Layer (src/ui)   │  ◄── Input sanitization & display
+└───────────────┬───────────────┘
+                │
+                ▼
+┌───────────────────────────────┐     ┌──────────────────────────────────┐
+│  2. Core Orchestrator         │────►│  3. Memory & RAG Helpers         │
+│     (src/core)                │◄────│     (src/memory & src/rag)       │
+└───────────────┬───────────────┘     │  • Load/save session turns       │
+                │                     │  • Rewrite follow-up query       │
+                │ Standalone Query    └──────────────────────────────────┘
+                ▼
+┌───────────────────────────────┐
+│  4. Semantic Retriever        │  ◄── Vector search over synthetic HR
+│     (src/retrieval)           │      policies (returns PolicyChunk[])
+└───────────────┬───────────────┘
+                │ Retrieved Chunks + Metadata
+                ▼
+┌───────────────────────────────┐
+│  5. Grounded LLM Generation   │  ◄── Strict citation-only prompt +
+│     & Output Validation       │      ungrounded refusal guardrail
+└───────────────┬───────────────┘
+                │
+                ▼
+[AgentResponse: Answer + Section Citations + Grounding Flag]
