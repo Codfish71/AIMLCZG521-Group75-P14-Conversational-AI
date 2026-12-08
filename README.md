@@ -51,3 +51,18 @@ The **Employee HR Policy Guide** is a stateful, citation-grounded conversational
                 │
                 ▼
 [AgentResponse: Answer + Section Citations + Grounding Flag]
+```
+
+## Retrieval development
+
+The policy retriever uses ChromaDB's local in-memory client and its default
+embedding function. The first index build may download the embedding model.
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -p 'test_retrieval.py' -v
+```
+
+`ingest_directory("data/hr_policies")` parses one `PolicyChunk` per `## SECTION-ID — Title`
+heading. `build_index()` creates a ChromaDB index, and `search(query, top_k)` returns
+ranked chunks with document and section metadata.
