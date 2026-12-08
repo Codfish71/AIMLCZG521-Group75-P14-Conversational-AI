@@ -3,6 +3,7 @@
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import chromadb
 
@@ -82,6 +83,52 @@ class ChromaRetrieverTests(unittest.TestCase):
         retriever = Retriever([], client=self.client, collection_name=collection_name)
 
         self.assertEqual(retriever.search("annual leave"), [])
+
+    def test_persistent_index_is_reused_when_corpus_is_unchanged(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            client = chromadb.PersistentClient(path=temp_dir)
+            chunks = ingest_directory("data/hr_policies")
+            first = Retriever(chunks, client=client, collection_name="persistent_test")
+
+            with patch.object(
+                first._collection,
+                "upsert",
+                wraps=first._collection.upsert,
+            ) as upsert:
+                second = Retriever(chunks, client=client, collection_name="persistent_test")
+
+            self.assertEqual(second._collection.count(), 48)
+            self.assertEqual(
+                second._collection.metadata["corpus_sha256"],
+                first._collection.metadata["corpus_sha256"],
+            )
+            self.assertEqual(
+                second.search("annual leave carry-forward", top_k=1)[0].section_id,
+                "LV-02",
+            )
+            upsert.assert_not_called()
+
+    def test_persistent_index_rebuilds_when_corpus_changes(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            client = chromadb.PersistentClient(path=temp_dir)
+            first_chunk = PolicyChunk(
+                doc_name="Policy",
+                section_id="LV-01",
+                section_title="Old policy",
+                text="Old policy text",
+            )
+            updated_chunk = first_chunk.model_copy(
+                update={"section_title": "Updated policy", "text": "Updated policy text"}
+            )
+            Retriever([first_chunk], client=client, collection_name="changed_test")
+
+            retriever = Retriever([updated_chunk], client=client, collection_name="changed_test")
+
+            self.assertEqual(retriever._collection.count(), 1)
+            self.assertEqual(
+                retriever.search("updated policy", top_k=1)[0].text,
+                "Updated policy text",
+            )
 
 
 if __name__ == "__main__":

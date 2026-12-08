@@ -1,14 +1,29 @@
 """ChromaDB-backed semantic search over HR policy chunks."""
 
 from collections.abc import Iterable
+import hashlib
+import json
 from pathlib import Path
 
 import chromadb
-
 from chromadb.api import ClientAPI
 
 from src.models.contracts import PolicyChunk
 from src.retrieval.ingest import ingest_directory
+
+
+def _corpus_fingerprint(chunks: list[PolicyChunk]) -> str:
+    corpus = [
+        {
+            "doc_name": chunk.doc_name,
+            "section_id": chunk.section_id,
+            "section_title": chunk.section_title,
+            "text": chunk.text,
+        }
+        for chunk in chunks
+    ]
+    serialized = json.dumps(corpus, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    return hashlib.sha256(serialized).hexdigest()
 
 
 class Retriever:
@@ -19,18 +34,34 @@ class Retriever:
         chunks: Iterable[PolicyChunk],
         *,
         client: ClientAPI | None = None,
+        persist_directory: str | Path = "data/chroma_db",
         collection_name: str = "hr_policies",
     ) -> None:
-        self._client = client if client is not None else chromadb.Client()
+        self._client = (
+            client
+            if client is not None
+            else chromadb.PersistentClient(path=str(persist_directory))
+        )
+        policy_chunks = list(chunks)
+        fingerprint = _corpus_fingerprint(policy_chunks)
+        metadata = {"hnsw:space": "cosine", "corpus_sha256": fingerprint}
         self._collection = self._client.get_or_create_collection(
             name=collection_name,
-            metadata={"hnsw:space": "cosine"},
+            metadata=metadata,
         )
-        existing_ids = self._collection.get(include=[])["ids"]
-        if existing_ids:
-            self._collection.delete(ids=existing_ids)
+        collection_metadata = self._collection.metadata or {}
+        if (
+            collection_metadata.get("corpus_sha256") == fingerprint
+            and self._collection.count() == len(policy_chunks)
+        ):
+            return
 
-        policy_chunks = list(chunks)
+        self._client.delete_collection(name=collection_name)
+        self._collection = self._client.create_collection(
+            name=collection_name,
+            metadata=metadata,
+        )
+
         if not policy_chunks:
             return
 
@@ -88,11 +119,13 @@ def build_index(
     policy_directory: str | Path = "data/hr_policies",
     *,
     client: ClientAPI | None = None,
+    persist_directory: str | Path = "data/chroma_db",
     collection_name: str = "hr_policies",
 ) -> Retriever:
     """Ingest the policy corpus and build a ChromaDB-backed retriever."""
     return Retriever(
         ingest_directory(policy_directory),
         client=client,
+        persist_directory=persist_directory,
         collection_name=collection_name,
     )
