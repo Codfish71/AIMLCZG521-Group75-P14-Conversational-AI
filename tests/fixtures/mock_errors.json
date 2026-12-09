@@ -1,0 +1,67 @@
+[
+  {
+    "test_id": "E001",
+    "inject": "retriever_empty",
+    "input": "How much annual leave do I get?",
+    "expected_response": {
+      "answer": "The provided HR policies do not specify this.",
+      "citations": [],
+      "grounded": false,
+      "standalone_query": "How much annual leave do I get?",
+      "retrieved_chunks": []
+    },
+    "expected_ui": "No citations; show ungrounded result."
+  },
+  {
+    "test_id": "E002",
+    "inject": "TimeoutError",
+    "input": "What is sick leave?",
+    "expected_ui": "Friendly timeout message; no success indicator or fabricated answer."
+  },
+  {
+    "test_id": "E003",
+    "inject": "RuntimeError",
+    "input": "What is hybrid work?",
+    "expected_ui": "Friendly backend error; no stack trace in normal view; allow retry."
+  },
+  {
+    "test_id": "E004",
+    "inject": "invalid_response",
+    "payload": {
+      "answer": null,
+      "grounded": "invalid",
+      "citations": []
+    },
+    "expected_ui": "Reject malformed response; do not display grounded success."
+  },
+  {
+    "test_id": "E005",
+    "inject": "invalid_citation",
+    "payload": {
+      "answer": "20 days",
+      "grounded": true,
+      "citations": [
+        {
+          "doc_name": "Unknown",
+          "section_id": "ZZ-99",
+          "section_title": "Invented"
+        }
+      ],
+      "standalone_query": "Annual leave?",
+      "retrieved_chunks": []
+    },
+    "expected_ui": "Flag invalid citation; do not represent as verified grounding."
+  },
+  {
+    "test_id": "E006",
+    "inject": "grounded_without_citation",
+    "payload": {
+      "answer": "20 days",
+      "grounded": true,
+      "citations": [],
+      "standalone_query": "Annual leave?",
+      "retrieved_chunks": []
+    },
+    "expected_ui": "Flag inconsistent response; no verified grounding badge."
+  }
+]

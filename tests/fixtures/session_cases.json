@@ -1,0 +1,180 @@
+[
+  {
+    "test_id": "S001",
+    "title": "Session isolation",
+    "steps": [
+      {
+        "session_id": "A",
+        "input": "What is annual leave carry-forward?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "Up to 5 days; use by 31 March next year.",
+          "required_section_ids": [
+            "LV-02"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "annual_leave_policy.md",
+              "section_id": "LV-02",
+              "section_title": "Annual leave carry-forward"
+            }
+          ]
+        }
+      },
+      {
+        "session_id": "B",
+        "input": "Can I carry them forward?",
+        "expected": {
+          "outcome": "clarification",
+          "reference_answer": "Clarify entitlement or safely decline.",
+          "required_section_ids": [],
+          "grounded": null,
+          "required_citations": []
+        }
+      },
+      {
+        "session_id": "A",
+        "input": "When do they expire?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "31 March following year.",
+          "required_section_ids": [
+            "LV-02"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "annual_leave_policy.md",
+              "section_id": "LV-02",
+              "section_title": "Annual leave carry-forward"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "S002",
+    "title": "Reset conversation",
+    "steps": [
+      {
+        "session_id": "C",
+        "input": "How many sick leave days do I get?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "10 paid days per calendar year.",
+          "required_section_ids": [
+            "LV-03"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "sick_leave_policy.md",
+              "section_id": "LV-03",
+              "section_title": "Sick leave"
+            }
+          ]
+        }
+      },
+      {
+        "action": "reset",
+        "session_id": "C",
+        "expected_ui": "New session identifier and empty displayed history."
+      },
+      {
+        "session_id": "NEW",
+        "input": "Can I carry them forward?",
+        "expected": {
+          "outcome": "clarification",
+          "reference_answer": "Clarify entitlement or safely decline.",
+          "required_section_ids": [],
+          "grounded": null,
+          "required_citations": []
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "S003",
+    "title": "Independent topic histories",
+    "steps": [
+      {
+        "session_id": "D",
+        "input": "What is the wellness allowance?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "Up to 3000 fictional currency units yearly.",
+          "required_section_ids": [
+            "BN-03"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "employee_benefits_policy.md",
+              "section_id": "BN-03",
+              "section_title": "Wellness benefit"
+            }
+          ]
+        }
+      },
+      {
+        "session_id": "E",
+        "input": "What is the learning allowance?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "Up to 15000 fictional currency units yearly.",
+          "required_section_ids": [
+            "BN-02"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "learning_development_policy.md",
+              "section_id": "BN-02",
+              "section_title": "Learning allowance"
+            }
+          ]
+        }
+      },
+      {
+        "session_id": "D",
+        "input": "Does it expire at year end?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "Unused wellness allowance expires at year end.",
+          "required_section_ids": [
+            "BN-03"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "employee_benefits_policy.md",
+              "section_id": "BN-03",
+              "section_title": "Wellness benefit"
+            }
+          ]
+        }
+      },
+      {
+        "session_id": "E",
+        "input": "Do I need prior approval?",
+        "expected": {
+          "outcome": "grounded_answer",
+          "reference_answer": "Prior manager approval required.",
+          "required_section_ids": [
+            "BN-02"
+          ],
+          "grounded": true,
+          "required_citations": [
+            {
+              "doc_name": "learning_development_policy.md",
+              "section_id": "BN-02",
+              "section_title": "Learning allowance"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
