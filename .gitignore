@@ -1,1 +1,10 @@
 data/chroma_db/
+
+.venv/
+__pycache__/
+.pytest_cache/
+data/sessions.db
+.venv/
+__pycache__/
+.pytest_cache/
+data/sessions.db
