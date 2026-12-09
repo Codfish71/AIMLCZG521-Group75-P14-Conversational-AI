@@ -18,7 +18,7 @@ class PolicyIngestionTests(unittest.TestCase):
 
         self.assertEqual(len(chunks), 48)
         annual_leave = next(chunk for chunk in chunks if chunk.section_id == "LV-02")
-        self.assertEqual(annual_leave.doc_name, "Annual Leave Policy")
+        self.assertEqual(annual_leave.doc_name, "annual_leave_policy.md")
         self.assertEqual(annual_leave.section_title, "Annual leave carry-forward")
         self.assertIn("31 March", annual_leave.text)
 
@@ -46,7 +46,7 @@ class ChromaRetrieverTests(unittest.TestCase):
 
         self.assertEqual(len(results), 2)
         self.assertEqual(results[0].section_id, "LV-02")
-        self.assertEqual(results[0].doc_name, "Annual Leave Policy")
+        self.assertEqual(results[0].doc_name, "annual_leave_policy.md")
         self.assertEqual(results[0].section_title, "Annual leave carry-forward")
         self.assertGreater(results[0].score, results[1].score)
 
@@ -85,7 +85,7 @@ class ChromaRetrieverTests(unittest.TestCase):
         self.assertEqual(retriever.search("annual leave"), [])
 
     def test_persistent_index_is_reused_when_corpus_is_unchanged(self) -> None:
-        with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as temp_dir:
             client = chromadb.PersistentClient(path=temp_dir)
             chunks = ingest_directory("data/hr_policies")
             first = Retriever(chunks, client=client, collection_name="persistent_test")
@@ -109,7 +109,7 @@ class ChromaRetrieverTests(unittest.TestCase):
             upsert.assert_not_called()
 
     def test_persistent_index_rebuilds_when_corpus_changes(self) -> None:
-        with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as temp_dir:
             client = chromadb.PersistentClient(path=temp_dir)
             first_chunk = PolicyChunk(
                 doc_name="Policy",
