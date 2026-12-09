@@ -5,7 +5,7 @@ import unittest
 from src.core.orchestrator import Orchestrator, PolicyAssistant
 from src.core.prompts import REFUSAL_MESSAGE
 from src.models.contracts import PolicyChunk, SessionTurn
-from src.rag.query_rewriter import QueryRewriter
+from src.rag.query_rewriter import GENERIC_LEAVE_OVERVIEW_QUERY, QueryRewriter
 
 
 ANNUAL_LEAVE_CHUNK = PolicyChunk(
@@ -13,6 +13,13 @@ ANNUAL_LEAVE_CHUNK = PolicyChunk(
     section_id="LV-02",
     section_title="Annual leave carry-forward",
     text="Up to 10 unused annual leave days may be carried forward.",
+)
+
+LEAVE_POLICY_CHUNK = PolicyChunk(
+    doc_name="leave_application_policy.md",
+    section_id="LA-01",
+    section_title="Request details and approval",
+    text="Employees should submit a leave request for manager approval.",
 )
 
 
@@ -76,6 +83,65 @@ class PolicyAssistantTests(unittest.TestCase):
                 self.assertEqual(response.answer, REFUSAL_MESSAGE)
                 self.assertFalse(response.grounded)
                 self.assertEqual(response.citations, [])
+
+    def test_generic_leave_policy_question_reaches_retrieval(self):
+        retrieved_queries = []
+
+        def retriever_fn(query):
+            retrieved_queries.append(query)
+            return [LEAVE_POLICY_CHUNK]
+
+        assistant = PolicyAssistant(
+            retriever_fn=retriever_fn,
+            llm_generate=lambda prompt: (
+                "Employees should submit a leave request for manager approval "
+                "[leave_application_policy.md#LA-01]"
+            ),
+        )
+
+        response = assistant.handle_turn("session-1", "Leave policy")
+
+        self.assertEqual(retrieved_queries, [GENERIC_LEAVE_OVERVIEW_QUERY])
+        self.assertTrue(response.grounded)
+        self.assertEqual(response.citations[0].section_id, "LA-01")
+
+    def test_natural_language_query_is_normalized_before_retrieval(self):
+        retrieved_queries = []
+        normalizer = lambda prompt: "annual leave: unused days carried into next year"
+
+        def retriever_fn(query):
+            retrieved_queries.append(query)
+            return [ANNUAL_LEAVE_CHUNK]
+
+        assistant = PolicyAssistant(
+            retriever_fn=retriever_fn,
+            query_rewriter=QueryRewriter(llm_fn=normalizer),
+            llm_generate=lambda prompt: (
+                "Up to 10 unused annual leave days may be carried forward "
+                "[annual_leave_policy.md#LV-02]"
+            ),
+        )
+
+        response = assistant.handle_turn(
+            "session-1", "Can I save some of my holiday days for next year?"
+        )
+
+        self.assertEqual(
+            retrieved_queries, ["annual leave: unused days carried into next year"]
+        )
+        self.assertTrue(response.grounded)
+        self.assertEqual(response.citations[0].section_id, "LV-02")
+
+    def test_llm_classified_out_of_scope_query_skips_retrieval(self):
+        assistant = PolicyAssistant(
+            retriever_fn=lambda query: self.fail("retrieval should not run"),
+            query_rewriter=QueryRewriter(llm_fn=lambda prompt: "OUT_OF_SCOPE"),
+        )
+
+        response = assistant.handle_turn("session-1", "What is the stock price?")
+
+        self.assertEqual(response.answer, REFUSAL_MESSAGE)
+        self.assertFalse(response.grounded)
 
     def test_uncited_or_invalid_llm_answers_are_refused(self):
         for generated_answer in (
