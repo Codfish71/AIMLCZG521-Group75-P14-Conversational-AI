@@ -74,8 +74,24 @@ the index when the policy corpus is unchanged and rebuilds it when the content c
 The default embedding model is downloaded and cached on the first index build.
 
 ```bash
-python3 -m pip install -r requirements.txt
-python3 -m unittest discover -s tests -p 'test_retrieval.py' -v
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+cp .env.example .env
+```
+
+Set `GEMINI_API_KEY` in `.env` to a Google AI Studio API key. The optional
+`GEMINI_MODEL` setting defaults to `gemini-2.5-flash`. Keep `.env` private; it is
+git-ignored. Without a configured key the assistant returns cited retrieved
+policy passages without calling Gemini.
+Google currently deprecates `gemini-2.5-flash` and routes requests to
+`gemini-3.5-flash-lite`; set `GEMINI_MODEL` to another supported model if desired.
+See the [Gemini 2.5 Flash model notes](https://aistudio.google.com/docs/models/gemini-2.5-flash).
+
+Run the unit tests from the repository root with:
+
+```bash
+python -m pytest -q
 ```
 
 `ingest_directory("data/hr_policies")` parses one `PolicyChunk` per `## SECTION-ID — Title`

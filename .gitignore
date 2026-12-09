@@ -1,5 +1,6 @@
 data/chroma_db/
-
+data/session_store.db
+.env
 .venv/
 __pycache__/
 .pytest_cache/

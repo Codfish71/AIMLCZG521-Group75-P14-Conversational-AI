@@ -8,7 +8,12 @@ import pytest
 from src.memory.session_store import SessionStore
 from src.models.contracts import PolicyChunk, SessionTurn
 from src.rag.citation_formatter import CitationFormatter, format_grounded_context
-from src.rag.query_rewriter import QueryRewriter, find_topic, rewrite_query
+from src.rag.query_rewriter import (
+    GENERIC_LEAVE_OVERVIEW_QUERY,
+    QueryRewriter,
+    find_topic,
+    rewrite_query,
+)
 
 MOCK_CHUNKS = [
     PolicyChunk(doc_name="annual_leave_policy.md", section_id="LV-02",
@@ -121,6 +126,16 @@ def test_follow_ups_resolve_for_all_corpus_topics(first_question, follow_up, exp
 def test_specific_leave_type_wins_over_leave_application():
     assert find_topic("How do I submit a parental leave request?") == "parental leave"
     assert find_topic("Can I get compensatory leave?") == "public holidays"
+
+
+def test_generic_leave_policy_matches_leave_application():
+    assert find_topic("Leave policy") == "leave application"
+    assert find_topic("Tell me more about Leave policy") == "leave application"
+    assert QueryRewriter().rewrite("Leave policy", []) == GENERIC_LEAVE_OVERVIEW_QUERY
+    assert (
+        QueryRewriter().rewrite("Tell me more about Leave policy", [])
+        == GENERIC_LEAVE_OVERVIEW_QUERY
+    )
 
 
 def test_unsupported_topic_is_not_steered():
