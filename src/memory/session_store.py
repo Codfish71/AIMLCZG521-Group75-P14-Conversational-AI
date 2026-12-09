@@ -26,7 +26,7 @@ class SessionStore:
         self._lock = threading.Lock()
         if db_path != ":memory:":
             Path(db_path).parent.mkdir(parents=True, exist_ok=True)
-        # check_same_thread=False lets Streamlit/FastAPI worker threads share it.
+        # check_same_thread=False lets worker threads share the connection.
         self._conn = sqlite3.connect(db_path, check_same_thread=False)
         self._create_schema()
 

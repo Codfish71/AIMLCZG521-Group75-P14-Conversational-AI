@@ -19,6 +19,7 @@ def create_app() -> PolicyAssistant:
         chunks,
         persist_directory=PROJECT_ROOT / "data/chroma_db",
     )
+    llm_generate = build_gemini_generator()
 
     def retrieve(query: str):
         top_k = 8 if query == GENERIC_LEAVE_OVERVIEW_QUERY else 4
@@ -27,12 +28,7 @@ def create_app() -> PolicyAssistant:
     return PolicyAssistant(
         retriever_fn=retrieve,
         memory_store=SessionStore(str(PROJECT_ROOT / "data/session_store.db")),
-        query_rewriter=QueryRewriter(),
+        query_rewriter=QueryRewriter(llm_fn=llm_generate),
         citation_formatter=CitationFormatter(),
-        llm_generate=build_gemini_generator(),
+        llm_generate=llm_generate,
     )
-
-
-if __name__ == "__main__":
-    app = create_app()
-    print("HR Policy Guide ready. Run: streamlit run src/ui/app.py")
