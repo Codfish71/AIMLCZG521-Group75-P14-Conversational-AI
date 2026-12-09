@@ -4,7 +4,7 @@ This is a proposed common assignment dataset, not real HR policy. Review and agr
 
 ## Integration
 
-Only index `data/hr_policies/*.md`. Each document has one H1 and H2 headings formatted `## SECTION-ID — Section title`. Preserve the section ID and title in `PolicyChunk`; use the document H1 or filename consistently for `doc_name`. The actual ingester has not been verified against this convention. Do not index this handover or UI test fixtures.
+Only index `data/hr_policies/*.md`. Each document has one H1 and H2 headings formatted `## SECTION-ID — Section title`. Preserve the section ID and title in `PolicyChunk`; use the Markdown filename, including `.md`, for `doc_name`. Do not index this handover or UI test fixtures.
 
 All 15 original mock section IDs and their exact policy paragraphs are preserved. Document names have changed because the original three documents are split across 12 files. Update any UI fixtures that assert document names. No relocation allowance or individual salary records are supplied; unsupported questions should not acquire invented answers. No actual employee data or credentials are included.
 ## Section mapping
