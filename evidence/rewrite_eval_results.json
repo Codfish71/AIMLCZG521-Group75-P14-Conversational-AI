@@ -1,0 +1,289 @@
+{
+  "k": 4,
+  "cases": 13,
+  "baseline": {
+    "hit@4": 0.692,
+    "hit@1": 0.231,
+    "mrr": 0.378
+  },
+  "rewritten": {
+    "hit@4": 1.0,
+    "hit@1": 0.538,
+    "mrr": 0.712
+  },
+  "rows": [
+    {
+      "policy": "annual_leave_policy",
+      "first_question": "How many annual leave days do I get?",
+      "follow_up": "What about carry-forward?",
+      "rewritten_query": "annual leave carry-forward",
+      "expected_section": "LV-02",
+      "baseline_top": [
+        "HP-03",
+        "TE-01",
+        "LV-07",
+        "LV-02"
+      ],
+      "rewritten_top": [
+        "LV-02",
+        "HP-03",
+        "LV-07",
+        "LV-08"
+      ],
+      "baseline_rank": 4,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "sick_leave_policy",
+      "first_question": "How many sick leave days do I get each year?",
+      "follow_up": "Can those be carried forward?",
+      "rewritten_query": "Can those be carried forward (sick leave)",
+      "expected_section": "LV-07",
+      "baseline_top": [
+        "TE-01",
+        "LV-02",
+        "LV-07",
+        "TE-04"
+      ],
+      "rewritten_top": [
+        "LV-07",
+        "SL-02",
+        "SP-03",
+        "LV-03"
+      ],
+      "baseline_rank": 3,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "sick_leave_policy",
+      "first_question": "What is the sick leave policy?",
+      "follow_up": "Who do I need to notify?",
+      "rewritten_query": "Who do I need to notify?",
+      "expected_section": "SL-01",
+      "baseline_top": [
+        "LA-02",
+        "SL-01",
+        "SP-01",
+        "HI-03"
+      ],
+      "rewritten_top": [
+        "LA-02",
+        "SL-01",
+        "SP-01",
+        "HI-03"
+      ],
+      "baseline_rank": 2,
+      "rewritten_rank": 2
+    },
+    {
+      "policy": "parental_leave_policy",
+      "first_question": "How long is parental leave?",
+      "follow_up": "How do I request it?",
+      "rewritten_query": "How do I request it (parental leave)",
+      "expected_section": "PL-02",
+      "baseline_top": [
+        "LA-02",
+        "BN-04",
+        "LV-08",
+        "WA-03"
+      ],
+      "rewritten_top": [
+        "PL-02",
+        "LV-08",
+        "LA-01",
+        "LV-05"
+      ],
+      "baseline_rank": null,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "special_leave_policy",
+      "first_question": "Do we get bereavement leave?",
+      "follow_up": "What about approval?",
+      "rewritten_query": "special leave approval",
+      "expected_section": "SP-03",
+      "baseline_top": [
+        "WA-03",
+        "LA-02",
+        "WH-01",
+        "TE-01"
+      ],
+      "rewritten_top": [
+        "SP-03",
+        "LA-01",
+        "HP-02",
+        "HP-03"
+      ],
+      "baseline_rank": null,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "holiday_policy",
+      "first_question": "Which public holidays do we get?",
+      "follow_up": "What if I have to work on one?",
+      "rewritten_query": "public holidays I have to work on one",
+      "expected_section": "HP-02",
+      "baseline_top": [
+        "RW-01",
+        "BN-01",
+        "WA-01",
+        "HP-02"
+      ],
+      "rewritten_top": [
+        "HP-01",
+        "HP-02",
+        "LV-02",
+        "RW-01"
+      ],
+      "baseline_rank": 4,
+      "rewritten_rank": 2
+    },
+    {
+      "policy": "leave_application_policy",
+      "first_question": "How do I apply for leave?",
+      "follow_up": "Can I cancel it later?",
+      "rewritten_query": "Can I cancel it later (leave application)",
+      "expected_section": "LA-02",
+      "baseline_top": [
+        "LA-02",
+        "RW-02",
+        "WH-01",
+        "EB-02"
+      ],
+      "rewritten_top": [
+        "LA-02",
+        "LD-03",
+        "LV-09",
+        "LA-01"
+      ],
+      "baseline_rank": 1,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "travel_expense_policy",
+      "first_question": "Do I need approval for business travel?",
+      "follow_up": "Which expenses are eligible?",
+      "rewritten_query": "Which expenses are eligible (travel expense)",
+      "expected_section": "TE-02",
+      "baseline_top": [
+        "TE-02",
+        "LD-01",
+        "TE-04",
+        "EB-02"
+      ],
+      "rewritten_top": [
+        "TE-02",
+        "TE-04",
+        "TE-01",
+        "LD-01"
+      ],
+      "baseline_rank": 1,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "health_insurance_policy",
+      "first_question": "What does health insurance cover?",
+      "follow_up": "How do I make a claim?",
+      "rewritten_query": "How do I make a claim?",
+      "expected_section": "HI-03",
+      "baseline_top": [
+        "TE-03",
+        "BN-04",
+        "HI-03",
+        "TE-04"
+      ],
+      "rewritten_top": [
+        "TE-03",
+        "BN-04",
+        "HI-03",
+        "TE-04"
+      ],
+      "baseline_rank": 3,
+      "rewritten_rank": 3
+    },
+    {
+      "policy": "learning_development_policy",
+      "first_question": "Is there a learning allowance?",
+      "follow_up": "Do I get time off for it?",
+      "rewritten_query": "Do I get time off for it (learning and development)",
+      "expected_section": "LD-03",
+      "baseline_top": [
+        "WH-01",
+        "WA-02",
+        "LV-05",
+        "LD-03"
+      ],
+      "rewritten_top": [
+        "WH-01",
+        "LD-02",
+        "LD-03",
+        "LV-01"
+      ],
+      "baseline_rank": 4,
+      "rewritten_rank": 3
+    },
+    {
+      "policy": "employee_benefits_policy",
+      "first_question": "Is there a wellness benefit?",
+      "follow_up": "What documents do I need?",
+      "rewritten_query": "What documents do I need (wellness benefit)",
+      "expected_section": "EB-01",
+      "baseline_top": [
+        "WA-04",
+        "LA-01",
+        "TE-03",
+        "LD-01"
+      ],
+      "rewritten_top": [
+        "EB-01",
+        "EB-02",
+        "PL-01",
+        "BN-04"
+      ],
+      "baseline_rank": null,
+      "rewritten_rank": 1
+    },
+    {
+      "policy": "remote_work_policy",
+      "first_question": "Can I work from home?",
+      "follow_up": "What about security rules?",
+      "rewritten_query": "remote work security rules",
+      "expected_section": "WA-04",
+      "baseline_top": [
+        "WA-04",
+        "RW-01",
+        "HI-01",
+        "PL-03"
+      ],
+      "rewritten_top": [
+        "PL-03",
+        "WA-01",
+        "WA-03",
+        "WA-04"
+      ],
+      "baseline_rank": 1,
+      "rewritten_rank": 4
+    },
+    {
+      "policy": "working_hours_policy",
+      "first_question": "What are the working hours?",
+      "follow_up": "Are they flexible?",
+      "rewritten_query": "Are they flexible (working hours)",
+      "expected_section": "WH-01",
+      "baseline_top": [
+        "HI-01",
+        "RW-01",
+        "PL-03",
+        "HI-02"
+      ],
+      "rewritten_top": [
+        "RW-01",
+        "WA-02",
+        "WH-01",
+        "PL-03"
+      ],
+      "baseline_rank": null,
+      "rewritten_rank": 3
+    }
+  ]
+}
