@@ -7,7 +7,7 @@
   "documents": [
     {
       "path": "data/hr_policies/annual_leave_policy.md",
-      "doc_name": "Annual Leave Policy",
+      "doc_name": "annual_leave_policy.md",
       "sha256": "b4d0a030abdd255a1a3f7dcc71a581297af08031637d1781b2e9b677c7808fea",
       "section_ids": [
         "LV-01",
@@ -18,7 +18,7 @@
     },
     {
       "path": "data/hr_policies/employee_benefits_policy.md",
-      "doc_name": "Employee Benefits Policy",
+      "doc_name": "employee_benefits_policy.md",
       "sha256": "fedb202db0a38f16183ca91334effcd010f0bf2cf837c02d4f4c817dd5a89cd2",
       "section_ids": [
         "BN-03",
@@ -29,7 +29,7 @@
     },
     {
       "path": "data/hr_policies/health_insurance_policy.md",
-      "doc_name": "Health Insurance Policy",
+      "doc_name": "health_insurance_policy.md",
       "sha256": "50bafc0ee8850c7c8b3a948351c2e37aa410bf49620c61539e6036f7c11ff96c",
       "section_ids": [
         "BN-01",
@@ -40,7 +40,7 @@
     },
     {
       "path": "data/hr_policies/holiday_policy.md",
-      "doc_name": "Holiday Policy",
+      "doc_name": "holiday_policy.md",
       "sha256": "aaf49b53962fbf825199bf339ea5c752a7cb72465515eef2adfb3c508f1ddf01",
       "section_ids": [
         "HP-01",
@@ -50,7 +50,7 @@
     },
     {
       "path": "data/hr_policies/learning_development_policy.md",
-      "doc_name": "Learning and Development Policy",
+      "doc_name": "learning_development_policy.md",
       "sha256": "b66d6150ffca389395f9fbe04dd75a65da8be69c961a142a30e6eabc3576b033",
       "section_ids": [
         "BN-02",
@@ -61,7 +61,7 @@
     },
     {
       "path": "data/hr_policies/leave_application_policy.md",
-      "doc_name": "Leave Application Policy",
+      "doc_name": "leave_application_policy.md",
       "sha256": "5be7a5e7f6deae13d8439a6163de537066a400f29e2b542d478b4a6abdd5ed36",
       "section_ids": [
         "LV-05",
@@ -72,7 +72,7 @@
     },
     {
       "path": "data/hr_policies/parental_leave_policy.md",
-      "doc_name": "Parental Leave Policy",
+      "doc_name": "parental_leave_policy.md",
       "sha256": "3d6eedf4a8da7a3600dca1a1eb92a5ea2fa5d250073768004c18c6d73ac68655",
       "section_ids": [
         "LV-06",
@@ -83,7 +83,7 @@
     },
     {
       "path": "data/hr_policies/remote_work_policy.md",
-      "doc_name": "Remote Work Policy",
+      "doc_name": "remote_work_policy.md",
       "sha256": "6f336ffdc5d0a8cebea29cc10144a230121e10acfa5b72a37fae54e656c5007c",
       "section_ids": [
         "WA-01",
@@ -95,7 +95,7 @@
     },
     {
       "path": "data/hr_policies/sick_leave_policy.md",
-      "doc_name": "Sick Leave Policy",
+      "doc_name": "sick_leave_policy.md",
       "sha256": "4e4ef9216852f0aab6cb22fa327b1eada1d063f7bf693f7dac3a87d5f6428a9a",
       "section_ids": [
         "LV-03",
@@ -106,7 +106,7 @@
     },
     {
       "path": "data/hr_policies/special_leave_policy.md",
-      "doc_name": "Special Leave Policy",
+      "doc_name": "special_leave_policy.md",
       "sha256": "9dc95a7fb01916d3e4aa59dd99dec1aaffcd2611c3950fab3192b5d9115b0d52",
       "section_ids": [
         "LV-04",
@@ -117,7 +117,7 @@
     },
     {
       "path": "data/hr_policies/travel_expense_policy.md",
-      "doc_name": "Travel and Expense Policy",
+      "doc_name": "travel_expense_policy.md",
       "sha256": "5596afcf68fb13b08301280464c1dba31d0a97ed9d7eb071cf35c6631a936311",
       "section_ids": [
         "TE-01",
@@ -128,7 +128,7 @@
     },
     {
       "path": "data/hr_policies/working_hours_policy.md",
-      "doc_name": "Working Hours Policy",
+      "doc_name": "working_hours_policy.md",
       "sha256": "d813db56b7667c3dc236f586621b223da314d389ca5e804750dc9768bd0f1337",
       "section_ids": [
         "WA-02",

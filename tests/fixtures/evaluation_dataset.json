@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "3.0",
   "corpus_version": "1.0",
   "cases": [
     {
@@ -15,7 +15,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-01",
             "section_title": "Annual leave"
           }
@@ -40,7 +40,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-02",
             "section_title": "Annual leave carry-forward"
           }
@@ -65,7 +65,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-08",
             "section_title": "Annual leave approval and balance"
           }
@@ -90,7 +90,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-09",
             "section_title": "Annual leave encashment"
           }
@@ -115,7 +115,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Sick Leave Policy",
+            "doc_name": "sick_leave_policy.md",
             "section_id": "LV-03",
             "section_title": "Sick leave"
           }
@@ -140,7 +140,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Sick Leave Policy",
+            "doc_name": "sick_leave_policy.md",
             "section_id": "LV-07",
             "section_title": "Sick leave carry-forward"
           }
@@ -165,7 +165,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Sick Leave Policy",
+            "doc_name": "sick_leave_policy.md",
             "section_id": "SL-01",
             "section_title": "Sickness notification"
           }
@@ -190,7 +190,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Sick Leave Policy",
+            "doc_name": "sick_leave_policy.md",
             "section_id": "SL-02",
             "section_title": "Sick leave exhaustion"
           }
@@ -215,7 +215,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Parental Leave Policy",
+            "doc_name": "parental_leave_policy.md",
             "section_id": "LV-06",
             "section_title": "Parental leave"
           }
@@ -240,7 +240,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Parental Leave Policy",
+            "doc_name": "parental_leave_policy.md",
             "section_id": "PL-01",
             "section_title": "Adoption and caregiver eligibility"
           }
@@ -265,7 +265,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Parental Leave Policy",
+            "doc_name": "parental_leave_policy.md",
             "section_id": "PL-02",
             "section_title": "Parental leave requests"
           }
@@ -290,7 +290,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Parental Leave Policy",
+            "doc_name": "parental_leave_policy.md",
             "section_id": "PL-03",
             "section_title": "Return to work"
           }
@@ -315,7 +315,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Special Leave Policy",
+            "doc_name": "special_leave_policy.md",
             "section_id": "LV-04",
             "section_title": "Unpaid leave"
           }
@@ -340,7 +340,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Special Leave Policy",
+            "doc_name": "special_leave_policy.md",
             "section_id": "SP-01",
             "section_title": "Bereavement leave"
           }
@@ -365,7 +365,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Special Leave Policy",
+            "doc_name": "special_leave_policy.md",
             "section_id": "SP-02",
             "section_title": "Marriage leave"
           }
@@ -390,7 +390,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Special Leave Policy",
+            "doc_name": "special_leave_policy.md",
             "section_id": "SP-03",
             "section_title": "Special leave approval"
           }
@@ -415,7 +415,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Leave Application Policy",
+            "doc_name": "leave_application_policy.md",
             "section_id": "LV-05",
             "section_title": "Leave applications"
           }
@@ -440,7 +440,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Leave Application Policy",
+            "doc_name": "leave_application_policy.md",
             "section_id": "LA-01",
             "section_title": "Request details and approval"
           }
@@ -465,7 +465,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Leave Application Policy",
+            "doc_name": "leave_application_policy.md",
             "section_id": "LA-02",
             "section_title": "Changing or cancelling leave"
           }
@@ -490,7 +490,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Leave Application Policy",
+            "doc_name": "leave_application_policy.md",
             "section_id": "LA-03",
             "section_title": "Overlapping leave requests"
           }
@@ -515,7 +515,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Health Insurance Policy",
+            "doc_name": "health_insurance_policy.md",
             "section_id": "BN-01",
             "section_title": "Health insurance"
           }
@@ -540,7 +540,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Health Insurance Policy",
+            "doc_name": "health_insurance_policy.md",
             "section_id": "HI-01",
             "section_title": "Coverage and plan documents"
           }
@@ -565,7 +565,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Health Insurance Policy",
+            "doc_name": "health_insurance_policy.md",
             "section_id": "HI-02",
             "section_title": "Enrollment changes"
           }
@@ -590,7 +590,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Health Insurance Policy",
+            "doc_name": "health_insurance_policy.md",
             "section_id": "HI-03",
             "section_title": "Insurance claims"
           }
@@ -615,7 +615,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Employee Benefits Policy",
+            "doc_name": "employee_benefits_policy.md",
             "section_id": "BN-03",
             "section_title": "Wellness benefit"
           }
@@ -640,7 +640,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Employee Benefits Policy",
+            "doc_name": "employee_benefits_policy.md",
             "section_id": "BN-04",
             "section_title": "Expense submission"
           }
@@ -665,7 +665,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Employee Benefits Policy",
+            "doc_name": "employee_benefits_policy.md",
             "section_id": "EB-01",
             "section_title": "Wellness eligibility and documentation"
           }
@@ -690,7 +690,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Employee Benefits Policy",
+            "doc_name": "employee_benefits_policy.md",
             "section_id": "EB-02",
             "section_title": "Duplicate and unsupported claims"
           }
@@ -715,7 +715,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Learning and Development Policy",
+            "doc_name": "learning_development_policy.md",
             "section_id": "BN-02",
             "section_title": "Learning allowance"
           }
@@ -740,7 +740,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Learning and Development Policy",
+            "doc_name": "learning_development_policy.md",
             "section_id": "LD-01",
             "section_title": "Eligible learning expenses"
           }
@@ -765,7 +765,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Learning and Development Policy",
+            "doc_name": "learning_development_policy.md",
             "section_id": "LD-02",
             "section_title": "Training reimbursement"
           }
@@ -790,7 +790,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Learning and Development Policy",
+            "doc_name": "learning_development_policy.md",
             "section_id": "LD-03",
             "section_title": "Training time"
           }
@@ -815,7 +815,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Remote Work Policy",
+            "doc_name": "remote_work_policy.md",
             "section_id": "WA-01",
             "section_title": "Hybrid work"
           }
@@ -840,7 +840,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Remote Work Policy",
+            "doc_name": "remote_work_policy.md",
             "section_id": "WA-03",
             "section_title": "Remote work requests"
           }
@@ -865,7 +865,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Remote Work Policy",
+            "doc_name": "remote_work_policy.md",
             "section_id": "WA-04",
             "section_title": "Remote work security"
           }
@@ -890,7 +890,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Remote Work Policy",
+            "doc_name": "remote_work_policy.md",
             "section_id": "RW-01",
             "section_title": "Remote work eligibility"
           }
@@ -915,7 +915,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Remote Work Policy",
+            "doc_name": "remote_work_policy.md",
             "section_id": "RW-02",
             "section_title": "Changes to remote work schedule"
           }
@@ -940,7 +940,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Working Hours Policy",
+            "doc_name": "working_hours_policy.md",
             "section_id": "WA-02",
             "section_title": "Working hours"
           }
@@ -965,7 +965,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Working Hours Policy",
+            "doc_name": "working_hours_policy.md",
             "section_id": "WH-01",
             "section_title": "Flexible work hours"
           }
@@ -990,7 +990,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Working Hours Policy",
+            "doc_name": "working_hours_policy.md",
             "section_id": "WH-02",
             "section_title": "Attendance and availability"
           }
@@ -1015,7 +1015,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Working Hours Policy",
+            "doc_name": "working_hours_policy.md",
             "section_id": "WH-03",
             "section_title": "Overtime"
           }
@@ -1040,7 +1040,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Holiday Policy",
+            "doc_name": "holiday_policy.md",
             "section_id": "HP-01",
             "section_title": "Public holidays"
           }
@@ -1065,7 +1065,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Holiday Policy",
+            "doc_name": "holiday_policy.md",
             "section_id": "HP-02",
             "section_title": "Work on a public holiday"
           }
@@ -1090,7 +1090,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Holiday Policy",
+            "doc_name": "holiday_policy.md",
             "section_id": "HP-03",
             "section_title": "Compensatory leave usage"
           }
@@ -1115,7 +1115,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Travel and Expense Policy",
+            "doc_name": "travel_expense_policy.md",
             "section_id": "TE-01",
             "section_title": "Business travel approval"
           }
@@ -1140,7 +1140,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Travel and Expense Policy",
+            "doc_name": "travel_expense_policy.md",
             "section_id": "TE-02",
             "section_title": "Eligible travel expenses"
           }
@@ -1165,7 +1165,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Travel and Expense Policy",
+            "doc_name": "travel_expense_policy.md",
             "section_id": "TE-03",
             "section_title": "Travel expense submission"
           }
@@ -1190,7 +1190,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Travel and Expense Policy",
+            "doc_name": "travel_expense_policy.md",
             "section_id": "TE-04",
             "section_title": "Travel exceptions"
           }
@@ -1216,12 +1216,12 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-01",
             "section_title": "Annual leave"
           },
           {
-            "doc_name": "Sick Leave Policy",
+            "doc_name": "sick_leave_policy.md",
             "section_id": "LV-03",
             "section_title": "Sick leave"
           }
@@ -1247,12 +1247,12 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-02",
             "section_title": "Annual leave carry-forward"
           },
           {
-            "doc_name": "Sick Leave Policy",
+            "doc_name": "sick_leave_policy.md",
             "section_id": "LV-07",
             "section_title": "Sick leave carry-forward"
           }
@@ -1278,12 +1278,12 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Learning and Development Policy",
+            "doc_name": "learning_development_policy.md",
             "section_id": "BN-02",
             "section_title": "Learning allowance"
           },
           {
-            "doc_name": "Employee Benefits Policy",
+            "doc_name": "employee_benefits_policy.md",
             "section_id": "BN-03",
             "section_title": "Wellness benefit"
           }
@@ -1309,12 +1309,12 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Remote Work Policy",
+            "doc_name": "remote_work_policy.md",
             "section_id": "WA-01",
             "section_title": "Hybrid work"
           },
           {
-            "doc_name": "Working Hours Policy",
+            "doc_name": "working_hours_policy.md",
             "section_id": "WA-02",
             "section_title": "Working hours"
           }
@@ -1444,7 +1444,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-08",
             "section_title": "Annual leave approval and balance"
           }
@@ -1469,7 +1469,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Working Hours Policy",
+            "doc_name": "working_hours_policy.md",
             "section_id": "WH-03",
             "section_title": "Overtime"
           }
@@ -1494,7 +1494,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Health Insurance Policy",
+            "doc_name": "health_insurance_policy.md",
             "section_id": "HI-01",
             "section_title": "Coverage and plan documents"
           }
@@ -1519,7 +1519,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Holiday Policy",
+            "doc_name": "holiday_policy.md",
             "section_id": "HP-01",
             "section_title": "Public holidays"
           }
@@ -1544,7 +1544,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Travel and Expense Policy",
+            "doc_name": "travel_expense_policy.md",
             "section_id": "TE-02",
             "section_title": "Eligible travel expenses"
           }
@@ -1569,7 +1569,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Annual Leave Policy",
+            "doc_name": "annual_leave_policy.md",
             "section_id": "LV-09",
             "section_title": "Annual leave encashment"
           }
@@ -1651,7 +1651,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Special Leave Policy",
+            "doc_name": "special_leave_policy.md",
             "section_id": "LV-04",
             "section_title": "Unpaid leave"
           }
@@ -1676,7 +1676,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Health Insurance Policy",
+            "doc_name": "health_insurance_policy.md",
             "section_id": "HI-03",
             "section_title": "Insurance claims"
           }
@@ -1701,7 +1701,7 @@
         "grounded": true,
         "required_citations": [
           {
-            "doc_name": "Parental Leave Policy",
+            "doc_name": "parental_leave_policy.md",
             "section_id": "LV-06",
             "section_title": "Parental leave"
           }
@@ -1731,7 +1731,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-01",
                 "section_title": "Annual leave"
               }
@@ -1741,7 +1741,7 @@
             "answer": "20 working days per calendar year for full-time employees; part-time prorated.",
             "citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-01",
                 "section_title": "Annual leave"
               }
@@ -1750,7 +1750,7 @@
             "standalone_query": "How many annual leave days do employees get?",
             "retrieved_chunks": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-01",
                 "section_title": "Annual leave",
                 "text": "Full-time employees receive 20 working days of annual leave per calendar year. Part-time entitlement is prorated.",
@@ -1772,7 +1772,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward"
               }
@@ -1782,7 +1782,7 @@
             "answer": "Up to 5 unused annual leave days; use by 31 March of following year.",
             "citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward"
               }
@@ -1791,7 +1791,7 @@
             "standalone_query": "Can unused annual leave be carried forward?",
             "retrieved_chunks": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward",
                 "text": "Up to 5 unused annual leave days may be carried forward. Use them by 31 March of the following year.",
@@ -1826,7 +1826,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave"
               }
@@ -1836,7 +1836,7 @@
             "answer": "10 paid sick leave days per calendar year.",
             "citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave"
               }
@@ -1845,7 +1845,7 @@
             "standalone_query": "How much sick leave do I get?",
             "retrieved_chunks": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave",
                 "text": "Employees receive 10 paid sick leave days per calendar year. A medical certificate is required for more than 2 consecutive working days.",
@@ -1867,7 +1867,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave"
               }
@@ -1877,7 +1877,7 @@
             "answer": "A medical certificate is required for more than 2 consecutive working days.",
             "citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave"
               }
@@ -1886,7 +1886,7 @@
             "standalone_query": "Is a medical certificate required for three consecutive sick leave working days?",
             "retrieved_chunks": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave",
                 "text": "Employees receive 10 paid sick leave days per calendar year. A medical certificate is required for more than 2 consecutive working days.",
@@ -1908,7 +1908,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-07",
                 "section_title": "Sick leave carry-forward"
               }
@@ -1918,7 +1918,7 @@
             "answer": "No; unused sick leave expires at calendar year end.",
             "citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-07",
                 "section_title": "Sick leave carry-forward"
               }
@@ -1927,7 +1927,7 @@
             "standalone_query": "Can unused sick leave be carried forward?",
             "retrieved_chunks": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-07",
                 "section_title": "Sick leave carry-forward",
                 "text": "Unused sick leave expires at the end of the calendar year and cannot be carried forward.",
@@ -1962,7 +1962,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward"
               }
@@ -1972,7 +1972,7 @@
             "answer": "Up to 5 days; use by 31 March next year.",
             "citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward"
               }
@@ -1981,7 +1981,7 @@
             "standalone_query": "What is annual leave carry-forward?",
             "retrieved_chunks": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward",
                 "text": "Up to 5 unused annual leave days may be carried forward. Use them by 31 March of the following year.",
@@ -2003,7 +2003,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-07",
                 "section_title": "Sick leave carry-forward"
               }
@@ -2013,7 +2013,7 @@
             "answer": "No; expires at calendar year end.",
             "citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-07",
                 "section_title": "Sick leave carry-forward"
               }
@@ -2022,7 +2022,7 @@
             "standalone_query": "Can unused sick leave be carried forward?",
             "retrieved_chunks": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-07",
                 "section_title": "Sick leave carry-forward",
                 "text": "Unused sick leave expires at the end of the calendar year and cannot be carried forward.",
@@ -2057,7 +2057,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "BN-02",
                 "section_title": "Learning allowance"
               }
@@ -2067,7 +2067,7 @@
             "answer": "Up to 15000 fictional currency units per calendar year; prior manager approval and receipts.",
             "citations": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "BN-02",
                 "section_title": "Learning allowance"
               }
@@ -2076,7 +2076,7 @@
             "standalone_query": "How much is the learning allowance?",
             "retrieved_chunks": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "BN-02",
                 "section_title": "Learning allowance",
                 "text": "Employees may claim up to 15000 fictional currency units per calendar year for approved training. Prior manager approval and receipts are required.",
@@ -2098,7 +2098,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "LD-02",
                 "section_title": "Training reimbursement"
               }
@@ -2108,7 +2108,7 @@
             "answer": "Within 30 calendar days of expense through HR portal; remaining allowance limit.",
             "citations": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "LD-02",
                 "section_title": "Training reimbursement"
               }
@@ -2117,7 +2117,7 @@
             "standalone_query": "When do I submit approved training reimbursement receipts?",
             "retrieved_chunks": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "LD-02",
                 "section_title": "Training reimbursement",
                 "text": "Submit approved training receipts through the HR portal within 30 calendar days of the expense. Reimbursement is limited to the remaining annual learning allowance.",
@@ -2152,7 +2152,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Remote Work Policy",
+                "doc_name": "remote_work_policy.md",
                 "section_id": "WA-01",
                 "section_title": "Hybrid work"
               }
@@ -2162,7 +2162,7 @@
             "answer": "Up to 2 working days weekly with manager approval for eligible employees.",
             "citations": [
               {
-                "doc_name": "Remote Work Policy",
+                "doc_name": "remote_work_policy.md",
                 "section_id": "WA-01",
                 "section_title": "Hybrid work"
               }
@@ -2171,7 +2171,7 @@
             "standalone_query": "How many remote working days per week are permitted?",
             "retrieved_chunks": [
               {
-                "doc_name": "Remote Work Policy",
+                "doc_name": "remote_work_policy.md",
                 "section_id": "WA-01",
                 "section_title": "Hybrid work",
                 "text": "Eligible employees may work remotely up to 2 working days per week with manager approval. Attend agreed team office days.",
@@ -2193,7 +2193,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Remote Work Policy",
+                "doc_name": "remote_work_policy.md",
                 "section_id": "RW-02",
                 "section_title": "Changes to remote work schedule"
               }
@@ -2203,7 +2203,7 @@
             "answer": "No; unused remote days do not accumulate.",
             "citations": [
               {
-                "doc_name": "Remote Work Policy",
+                "doc_name": "remote_work_policy.md",
                 "section_id": "RW-02",
                 "section_title": "Changes to remote work schedule"
               }
@@ -2212,7 +2212,7 @@
             "standalone_query": "Can unused remote work days be accumulated?",
             "retrieved_chunks": [
               {
-                "doc_name": "Remote Work Policy",
+                "doc_name": "remote_work_policy.md",
                 "section_id": "RW-02",
                 "section_title": "Changes to remote work schedule",
                 "text": "Agree changes to remote days with the manager before the affected day. Unused remote days do not accumulate for use in a later week.",
@@ -2247,7 +2247,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Health Insurance Policy",
+                "doc_name": "health_insurance_policy.md",
                 "section_id": "BN-01",
                 "section_title": "Health insurance"
               }
@@ -2257,7 +2257,7 @@
             "answer": "From start date; dependants may enroll during annual enrollment.",
             "citations": [
               {
-                "doc_name": "Health Insurance Policy",
+                "doc_name": "health_insurance_policy.md",
                 "section_id": "BN-01",
                 "section_title": "Health insurance"
               }
@@ -2266,7 +2266,7 @@
             "standalone_query": "When can eligible full-time employees enroll in health insurance?",
             "retrieved_chunks": [
               {
-                "doc_name": "Health Insurance Policy",
+                "doc_name": "health_insurance_policy.md",
                 "section_id": "BN-01",
                 "section_title": "Health insurance",
                 "text": "Eligible full-time employees may enroll from their start date. Dependants may enroll during annual enrollment.",
@@ -2288,7 +2288,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Health Insurance Policy",
+                "doc_name": "health_insurance_policy.md",
                 "section_id": "HI-02",
                 "section_title": "Enrollment changes"
               }
@@ -2298,7 +2298,7 @@
             "answer": "Subject to insurer and HR eligibility rules; contact HR.",
             "citations": [
               {
-                "doc_name": "Health Insurance Policy",
+                "doc_name": "health_insurance_policy.md",
                 "section_id": "HI-02",
                 "section_title": "Enrollment changes"
               }
@@ -2307,7 +2307,7 @@
             "standalone_query": "Can dependants enroll outside annual enrollment?",
             "retrieved_chunks": [
               {
-                "doc_name": "Health Insurance Policy",
+                "doc_name": "health_insurance_policy.md",
                 "section_id": "HI-02",
                 "section_title": "Enrollment changes",
                 "text": "Employees may request dependant enrollment during annual enrollment. Changes outside that period are subject to insurer and HR eligibility rules; contact HR for confirmation.",
@@ -2342,7 +2342,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Holiday Policy",
+                "doc_name": "holiday_policy.md",
                 "section_id": "HP-02",
                 "section_title": "Work on a public holiday"
               }
@@ -2352,7 +2352,7 @@
             "answer": "One working day may be approved for a full day worked; manager approval required.",
             "citations": [
               {
-                "doc_name": "Holiday Policy",
+                "doc_name": "holiday_policy.md",
                 "section_id": "HP-02",
                 "section_title": "Work on a public holiday"
               }
@@ -2361,7 +2361,7 @@
             "standalone_query": "Can compensatory leave be approved for working a public holiday?",
             "retrieved_chunks": [
               {
-                "doc_name": "Holiday Policy",
+                "doc_name": "holiday_policy.md",
                 "section_id": "HP-02",
                 "section_title": "Work on a public holiday",
                 "text": "Employees asked to work on a scheduled public holiday must obtain manager approval. Compensatory leave of one working day may be approved for a full day worked on a designated holiday.",
@@ -2383,7 +2383,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Holiday Policy",
+                "doc_name": "holiday_policy.md",
                 "section_id": "HP-03",
                 "section_title": "Compensatory leave usage"
               }
@@ -2393,7 +2393,7 @@
             "answer": "Within 60 calendar days of holiday, subject to manager approval and operational requirements.",
             "citations": [
               {
-                "doc_name": "Holiday Policy",
+                "doc_name": "holiday_policy.md",
                 "section_id": "HP-03",
                 "section_title": "Compensatory leave usage"
               }
@@ -2402,7 +2402,7 @@
             "standalone_query": "When must approved compensatory leave be used?",
             "retrieved_chunks": [
               {
-                "doc_name": "Holiday Policy",
+                "doc_name": "holiday_policy.md",
                 "section_id": "HP-03",
                 "section_title": "Compensatory leave usage",
                 "text": "Approved compensatory leave should be used within 60 calendar days of the holiday, subject to manager approval and operational requirements. It is separate from annual leave carry-forward.",
@@ -2437,7 +2437,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Travel and Expense Policy",
+                "doc_name": "travel_expense_policy.md",
                 "section_id": "TE-02",
                 "section_title": "Eligible travel expenses"
               }
@@ -2447,7 +2447,7 @@
             "answer": "Reasonable approved transport, accommodation and business meals with itemized receipts.",
             "citations": [
               {
-                "doc_name": "Travel and Expense Policy",
+                "doc_name": "travel_expense_policy.md",
                 "section_id": "TE-02",
                 "section_title": "Eligible travel expenses"
               }
@@ -2456,7 +2456,7 @@
             "standalone_query": "What business travel expenses may be reimbursed?",
             "retrieved_chunks": [
               {
-                "doc_name": "Travel and Expense Policy",
+                "doc_name": "travel_expense_policy.md",
                 "section_id": "TE-02",
                 "section_title": "Eligible travel expenses",
                 "text": "Reasonable approved transport, accommodation and business meal expenses may be reimbursed with itemized receipts. No fixed daily allowance or hotel rate is specified in this policy.",
@@ -2478,7 +2478,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Travel and Expense Policy",
+                "doc_name": "travel_expense_policy.md",
                 "section_id": "TE-03",
                 "section_title": "Travel expense submission"
               }
@@ -2488,7 +2488,7 @@
             "answer": "Within 30 calendar days through HR portal with receipts and travel approval reference.",
             "citations": [
               {
-                "doc_name": "Travel and Expense Policy",
+                "doc_name": "travel_expense_policy.md",
                 "section_id": "TE-03",
                 "section_title": "Travel expense submission"
               }
@@ -2497,7 +2497,7 @@
             "standalone_query": "What is the deadline for business travel expense submission?",
             "retrieved_chunks": [
               {
-                "doc_name": "Travel and Expense Policy",
+                "doc_name": "travel_expense_policy.md",
                 "section_id": "TE-03",
                 "section_title": "Travel expense submission",
                 "text": "Submit approved business travel claims through the HR portal within 30 calendar days of the expense. Include receipts and the travel approval reference.",
@@ -2530,7 +2530,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward"
               }
@@ -2560,7 +2560,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Annual Leave Policy",
+                "doc_name": "annual_leave_policy.md",
                 "section_id": "LV-02",
                 "section_title": "Annual leave carry-forward"
               }
@@ -2586,7 +2586,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Sick Leave Policy",
+                "doc_name": "sick_leave_policy.md",
                 "section_id": "LV-03",
                 "section_title": "Sick leave"
               }
@@ -2628,7 +2628,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Employee Benefits Policy",
+                "doc_name": "employee_benefits_policy.md",
                 "section_id": "BN-03",
                 "section_title": "Wellness benefit"
               }
@@ -2647,7 +2647,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "BN-02",
                 "section_title": "Learning allowance"
               }
@@ -2666,7 +2666,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Employee Benefits Policy",
+                "doc_name": "employee_benefits_policy.md",
                 "section_id": "BN-03",
                 "section_title": "Wellness benefit"
               }
@@ -2685,7 +2685,7 @@
             "grounded": true,
             "required_citations": [
               {
-                "doc_name": "Learning and Development Policy",
+                "doc_name": "learning_development_policy.md",
                 "section_id": "BN-02",
                 "section_title": "Learning allowance"
               }

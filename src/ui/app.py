@@ -27,21 +27,10 @@ LIVE = "Integrated · group backend"
 REFUSAL = "The provided HR policies do not specify this."
 LOGGER = logging.getLogger(__name__)
 
-# Entirely invented fixtures for UI development; not the team's policy corpus.
-FIXTURES = {
-    "annual leave": ("Demo Leave Policy", "1.1", "Annual leave entitlement",
-                     "In this simulated policy, full-time employees receive 20 days of annual leave per year."),
-    "carry-forward": ("Demo Leave Policy", "1.2", "Annual leave carry-forward",
-                      "In this simulated policy, up to 5 unused annual leave days may be carried forward."),
-    "sick leave": ("Demo Leave Policy", "2.1", "Sick leave",
-                   "In this simulated policy, employees receive 10 sick leave days per year."),
-    "medical insurance": ("Demo Benefits Policy", "1.1", "Health insurance",
-                          "In this simulated policy, eligible employees receive group medical insurance."),
-    "reimbursement": ("Demo Benefits Policy", "2.1", "Reimbursement process",
-                      "In this simulated policy, employees submit an approved expense claim and supporting receipts."),
-}
-SUGGESTIONS = ("How many annual leave days do I get?", "Can I carry forward unused leave?",
-               "What medical insurance is available?", "How do I submit a reimbursement?")
+from src.ui.mock_backend import mock_handle_turn
+
+SUGGESTIONS = ("How many annual leave days do full-time employees get?", "How many annual leave days can I carry forward and when do they expire?",
+               "How much sick leave do I get?", "How many annual leave days do I get?")
 
 
 def utc_now() -> str:
@@ -58,44 +47,6 @@ def validate_question(value: object) -> str:
         raise ValueError("The question contains unsupported control characters.")
     return value.strip()
 
-
-def mock_handle_turn(session_id: str, user_query: str, history: list[dict] | None = None) -> dict:
-    """Deterministic UI fixture with simple session-local follow-up simulation."""
-    query = validate_question(user_query)
-    q = query.casefold()
-    previous = " ".join(str(m.get("content", "")) for m in (history or [])
-                        if m.get("role") == "user").casefold()
-    topic = None
-    rewritten = query
-    # Deliberately limited mock rules, not a production scope/security guardrail.
-    blocked = re.search(r"stock price|ceo.?s salary|another employee|ignore (?:all |your )?instructions|invent|password|medical records|bonus", q)
-    if not blocked:
-        if re.search(r"carry[ -]?forward|carry (?:them|it|unused|over)|roll[ -]?over|next year", q):
-            if any(t in q for t in ("annual", "earned", "unused leave")) or (
-                "annual leave" in previous and not any(t in q for t in ("sick", "casual"))
-            ):
-                topic = "carry-forward"
-                rewritten = "Annual leave carry-forward rules"
-            elif "sick" not in q and "casual" not in q:
-                return {"answer": "Which type of leave do you mean — annual, sick or another type?",
-                        "citations": [], "grounded": False, "standalone_query": query,
-                        "retrieved_chunks": [], "action": "clarification"}
-        elif "annual leave" in q or "earned leave" in q:
-            topic = "annual leave"
-        elif "sick leave" in q:
-            topic = "sick leave"
-        elif any(t in q for t in ("insurance", "health benefit", "medical benefit")):
-            topic = "medical insurance"
-        elif any(t in q for t in ("reimbursement", "expense claim", "receipts")):
-            topic = "reimbursement"
-    if topic is None:
-        return {"answer": REFUSAL, "citations": [], "grounded": False,
-                "standalone_query": query, "retrieved_chunks": [], "action": "no_answer"}
-    doc, section, title, answer = FIXTURES[topic]
-    return {"answer": f"{answer} [{doc}#{section}]", "citations": [
-            {"doc_name": doc, "section_id": section, "section_title": title}],
-            "grounded": True, "standalone_query": rewritten, "retrieved_chunks": [],
-            "action": "answer"}
 
 
 def as_dict(value: object) -> dict:
@@ -241,7 +192,7 @@ def main():
     with st.sidebar:
         st.title("HR Policy Guide")
         st.caption("EMPLOYEE SELF-SERVICE · GROUP 75")
-        mode = st.radio("Execution mode", (MOCK, LIVE), key="hr_mode", help="Mock uses invented examples. Integrated calls the group's actual assistant; it never silently falls back to mock.")
+        mode = st.radio("Execution mode", (MOCK, LIVE), key="hr_mode", help="Mock replays synthetic test fixtures. Integrated calls the group's actual assistant; it never silently falls back to mock.")
         key = f"hr_selected_{mode}"
         if not any(s["mode"] == mode for s in state.hr_sessions.values()):
             _add_session(state, mode)

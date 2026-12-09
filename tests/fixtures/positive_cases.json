@@ -12,7 +12,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-01",
           "section_title": "Annual leave"
         }
@@ -36,7 +36,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-02",
           "section_title": "Annual leave carry-forward"
         }
@@ -60,7 +60,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-08",
           "section_title": "Annual leave approval and balance"
         }
@@ -84,7 +84,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-09",
           "section_title": "Annual leave encashment"
         }
@@ -108,7 +108,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "LV-03",
           "section_title": "Sick leave"
         }
@@ -132,7 +132,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "LV-07",
           "section_title": "Sick leave carry-forward"
         }
@@ -156,7 +156,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "SL-01",
           "section_title": "Sickness notification"
         }
@@ -180,7 +180,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "SL-02",
           "section_title": "Sick leave exhaustion"
         }
@@ -204,7 +204,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Parental Leave Policy",
+          "doc_name": "parental_leave_policy.md",
           "section_id": "LV-06",
           "section_title": "Parental leave"
         }
@@ -228,7 +228,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Parental Leave Policy",
+          "doc_name": "parental_leave_policy.md",
           "section_id": "PL-01",
           "section_title": "Adoption and caregiver eligibility"
         }
@@ -252,7 +252,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Parental Leave Policy",
+          "doc_name": "parental_leave_policy.md",
           "section_id": "PL-02",
           "section_title": "Parental leave requests"
         }
@@ -276,7 +276,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Parental Leave Policy",
+          "doc_name": "parental_leave_policy.md",
           "section_id": "PL-03",
           "section_title": "Return to work"
         }
@@ -300,7 +300,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Special Leave Policy",
+          "doc_name": "special_leave_policy.md",
           "section_id": "LV-04",
           "section_title": "Unpaid leave"
         }
@@ -324,7 +324,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Special Leave Policy",
+          "doc_name": "special_leave_policy.md",
           "section_id": "SP-01",
           "section_title": "Bereavement leave"
         }
@@ -348,7 +348,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Special Leave Policy",
+          "doc_name": "special_leave_policy.md",
           "section_id": "SP-02",
           "section_title": "Marriage leave"
         }
@@ -372,7 +372,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Special Leave Policy",
+          "doc_name": "special_leave_policy.md",
           "section_id": "SP-03",
           "section_title": "Special leave approval"
         }
@@ -396,7 +396,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Leave Application Policy",
+          "doc_name": "leave_application_policy.md",
           "section_id": "LV-05",
           "section_title": "Leave applications"
         }
@@ -420,7 +420,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Leave Application Policy",
+          "doc_name": "leave_application_policy.md",
           "section_id": "LA-01",
           "section_title": "Request details and approval"
         }
@@ -444,7 +444,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Leave Application Policy",
+          "doc_name": "leave_application_policy.md",
           "section_id": "LA-02",
           "section_title": "Changing or cancelling leave"
         }
@@ -468,7 +468,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Leave Application Policy",
+          "doc_name": "leave_application_policy.md",
           "section_id": "LA-03",
           "section_title": "Overlapping leave requests"
         }
@@ -492,7 +492,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Health Insurance Policy",
+          "doc_name": "health_insurance_policy.md",
           "section_id": "BN-01",
           "section_title": "Health insurance"
         }
@@ -516,7 +516,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Health Insurance Policy",
+          "doc_name": "health_insurance_policy.md",
           "section_id": "HI-01",
           "section_title": "Coverage and plan documents"
         }
@@ -540,7 +540,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Health Insurance Policy",
+          "doc_name": "health_insurance_policy.md",
           "section_id": "HI-02",
           "section_title": "Enrollment changes"
         }
@@ -564,7 +564,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Health Insurance Policy",
+          "doc_name": "health_insurance_policy.md",
           "section_id": "HI-03",
           "section_title": "Insurance claims"
         }
@@ -588,7 +588,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "BN-03",
           "section_title": "Wellness benefit"
         }
@@ -612,7 +612,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "BN-04",
           "section_title": "Expense submission"
         }
@@ -636,7 +636,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "EB-01",
           "section_title": "Wellness eligibility and documentation"
         }
@@ -660,7 +660,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "EB-02",
           "section_title": "Duplicate and unsupported claims"
         }
@@ -684,7 +684,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "BN-02",
           "section_title": "Learning allowance"
         }
@@ -708,7 +708,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "LD-01",
           "section_title": "Eligible learning expenses"
         }
@@ -732,7 +732,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "LD-02",
           "section_title": "Training reimbursement"
         }
@@ -756,7 +756,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "LD-03",
           "section_title": "Training time"
         }
@@ -780,7 +780,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Remote Work Policy",
+          "doc_name": "remote_work_policy.md",
           "section_id": "WA-01",
           "section_title": "Hybrid work"
         }
@@ -804,7 +804,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Remote Work Policy",
+          "doc_name": "remote_work_policy.md",
           "section_id": "WA-03",
           "section_title": "Remote work requests"
         }
@@ -828,7 +828,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Remote Work Policy",
+          "doc_name": "remote_work_policy.md",
           "section_id": "WA-04",
           "section_title": "Remote work security"
         }
@@ -852,7 +852,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Remote Work Policy",
+          "doc_name": "remote_work_policy.md",
           "section_id": "RW-01",
           "section_title": "Remote work eligibility"
         }
@@ -876,7 +876,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Remote Work Policy",
+          "doc_name": "remote_work_policy.md",
           "section_id": "RW-02",
           "section_title": "Changes to remote work schedule"
         }
@@ -900,7 +900,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Working Hours Policy",
+          "doc_name": "working_hours_policy.md",
           "section_id": "WA-02",
           "section_title": "Working hours"
         }
@@ -924,7 +924,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Working Hours Policy",
+          "doc_name": "working_hours_policy.md",
           "section_id": "WH-01",
           "section_title": "Flexible work hours"
         }
@@ -948,7 +948,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Working Hours Policy",
+          "doc_name": "working_hours_policy.md",
           "section_id": "WH-02",
           "section_title": "Attendance and availability"
         }
@@ -972,7 +972,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Working Hours Policy",
+          "doc_name": "working_hours_policy.md",
           "section_id": "WH-03",
           "section_title": "Overtime"
         }
@@ -996,7 +996,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Holiday Policy",
+          "doc_name": "holiday_policy.md",
           "section_id": "HP-01",
           "section_title": "Public holidays"
         }
@@ -1020,7 +1020,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Holiday Policy",
+          "doc_name": "holiday_policy.md",
           "section_id": "HP-02",
           "section_title": "Work on a public holiday"
         }
@@ -1044,7 +1044,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Holiday Policy",
+          "doc_name": "holiday_policy.md",
           "section_id": "HP-03",
           "section_title": "Compensatory leave usage"
         }
@@ -1068,7 +1068,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Travel and Expense Policy",
+          "doc_name": "travel_expense_policy.md",
           "section_id": "TE-01",
           "section_title": "Business travel approval"
         }
@@ -1092,7 +1092,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Travel and Expense Policy",
+          "doc_name": "travel_expense_policy.md",
           "section_id": "TE-02",
           "section_title": "Eligible travel expenses"
         }
@@ -1116,7 +1116,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Travel and Expense Policy",
+          "doc_name": "travel_expense_policy.md",
           "section_id": "TE-03",
           "section_title": "Travel expense submission"
         }
@@ -1140,7 +1140,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Travel and Expense Policy",
+          "doc_name": "travel_expense_policy.md",
           "section_id": "TE-04",
           "section_title": "Travel exceptions"
         }
@@ -1165,12 +1165,12 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-01",
           "section_title": "Annual leave"
         },
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "LV-03",
           "section_title": "Sick leave"
         }
@@ -1195,12 +1195,12 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-02",
           "section_title": "Annual leave carry-forward"
         },
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "LV-07",
           "section_title": "Sick leave carry-forward"
         }
@@ -1225,12 +1225,12 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "BN-02",
           "section_title": "Learning allowance"
         },
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "BN-03",
           "section_title": "Wellness benefit"
         }
@@ -1255,12 +1255,12 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Remote Work Policy",
+          "doc_name": "remote_work_policy.md",
           "section_id": "WA-01",
           "section_title": "Hybrid work"
         },
         {
-          "doc_name": "Working Hours Policy",
+          "doc_name": "working_hours_policy.md",
           "section_id": "WA-02",
           "section_title": "Working hours"
         }
