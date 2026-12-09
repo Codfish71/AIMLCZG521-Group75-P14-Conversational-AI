@@ -38,7 +38,7 @@ TOPIC_SYNONYMS: dict[str, list[str]] = {
     # leave_application_policy.md: LV-05, LA-01, LA-02, LA-03
     "leave application": ["leave application", "apply for leave", "leave request",
                           "cancel leave", "cancel my leave", "change my leave",
-                          "overlapping leave"],
+                          "overlapping leave", "leave"],
     # travel_expense_policy.md: TE-01..TE-04 (before insurance: "travel insurance")
     "travel expense": ["travel expense", "travel expenses", "business travel", "travel",
                        "trip", "per diem"],
@@ -64,6 +64,15 @@ REFERENCE_WORDS = re.compile(
     r"\b(it|its|that|this|those|these|them|they|same|the above)\b", re.IGNORECASE
 )
 MAX_WORDS_FOR_SHORT_FOLLOW_UP = 5
+GENERIC_LEAVE_OVERVIEW_QUERY = (
+    "overview of annual leave, sick leave, parental leave, special leave "
+    "and leave application policies"
+)
+GENERIC_LEAVE_OVERVIEW = re.compile(
+    r"^\s*(?:(?:tell me(?: more)? about|explain)\s+)?(?:the\s+)?"
+    r"leave polic(?:y|ies)\s*[?.!]*\s*$",
+    re.IGNORECASE,
+)
 
 LLM_PROMPT = (
     "Rewrite the user's last question as a standalone HR policy search query.\n"
@@ -94,7 +103,11 @@ class QueryRewriter:
     def rewrite(self, message: str, history: Sequence[SessionTurn]) -> str:
         """Method called by the orchestrator."""
         query = (message or "").strip()
-        if not query or not history:
+        if not query:
+            return query
+        if GENERIC_LEAVE_OVERVIEW.fullmatch(query):
+            return GENERIC_LEAVE_OVERVIEW_QUERY
+        if not history:
             return query
         if self.llm_fn:
             rewritten = self._rewrite_with_llm(query, history)
