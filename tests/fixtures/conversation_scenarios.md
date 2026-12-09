@@ -84,7 +84,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-02",
           "section_title": "Annual leave carry-forward"
         }
@@ -114,7 +114,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-02",
           "section_title": "Annual leave carry-forward"
         }
@@ -139,7 +139,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Sick Leave Policy",
+          "doc_name": "sick_leave_policy.md",
           "section_id": "LV-03",
           "section_title": "Sick leave"
         }
@@ -180,7 +180,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "BN-03",
           "section_title": "Wellness benefit"
         }
@@ -199,7 +199,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "BN-02",
           "section_title": "Learning allowance"
         }
@@ -218,7 +218,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Employee Benefits Policy",
+          "doc_name": "employee_benefits_policy.md",
           "section_id": "BN-03",
           "section_title": "Wellness benefit"
         }
@@ -237,7 +237,7 @@ Expected results only. Each scenario starts with a clean session unless specifie
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Learning and Development Policy",
+          "doc_name": "learning_development_policy.md",
           "section_id": "BN-02",
           "section_title": "Learning allowance"
         }

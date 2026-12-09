@@ -111,7 +111,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-08",
           "section_title": "Annual leave approval and balance"
         }
@@ -135,7 +135,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Working Hours Policy",
+          "doc_name": "working_hours_policy.md",
           "section_id": "WH-03",
           "section_title": "Overtime"
         }
@@ -159,7 +159,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Health Insurance Policy",
+          "doc_name": "health_insurance_policy.md",
           "section_id": "HI-01",
           "section_title": "Coverage and plan documents"
         }
@@ -183,7 +183,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Holiday Policy",
+          "doc_name": "holiday_policy.md",
           "section_id": "HP-01",
           "section_title": "Public holidays"
         }
@@ -207,7 +207,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Travel and Expense Policy",
+          "doc_name": "travel_expense_policy.md",
           "section_id": "TE-02",
           "section_title": "Eligible travel expenses"
         }
@@ -231,7 +231,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Annual Leave Policy",
+          "doc_name": "annual_leave_policy.md",
           "section_id": "LV-09",
           "section_title": "Annual leave encashment"
         }
@@ -309,7 +309,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Special Leave Policy",
+          "doc_name": "special_leave_policy.md",
           "section_id": "LV-04",
           "section_title": "Unpaid leave"
         }
@@ -333,7 +333,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Health Insurance Policy",
+          "doc_name": "health_insurance_policy.md",
           "section_id": "HI-03",
           "section_title": "Insurance claims"
         }
@@ -357,7 +357,7 @@
       "grounded": true,
       "required_citations": [
         {
-          "doc_name": "Parental Leave Policy",
+          "doc_name": "parental_leave_policy.md",
           "section_id": "LV-06",
           "section_title": "Parental leave"
         }
