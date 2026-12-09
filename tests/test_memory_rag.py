@@ -8,7 +8,12 @@ import pytest
 from src.memory.session_store import SessionStore
 from src.models.contracts import PolicyChunk, SessionTurn
 from src.rag.citation_formatter import CitationFormatter, format_grounded_context
-from src.rag.query_rewriter import QueryRewriter, find_topic, rewrite_query
+from src.rag.query_rewriter import (
+    GENERIC_LEAVE_OVERVIEW_QUERY,
+    QueryRewriter,
+    find_topic,
+    rewrite_query,
+)
 
 MOCK_CHUNKS = [
     PolicyChunk(doc_name="annual_leave_policy.md", section_id="LV-02",
@@ -123,6 +128,16 @@ def test_specific_leave_type_wins_over_leave_application():
     assert find_topic("Can I get compensatory leave?") == "public holidays"
 
 
+def test_generic_leave_policy_matches_leave_application():
+    assert find_topic("Leave policy") == "leave application"
+    assert find_topic("Tell me more about Leave policy") == "leave application"
+    assert QueryRewriter().rewrite("Leave policy", []) == GENERIC_LEAVE_OVERVIEW_QUERY
+    assert (
+        QueryRewriter().rewrite("Tell me more about Leave policy", [])
+        == GENERIC_LEAVE_OVERVIEW_QUERY
+    )
+
+
 def test_unsupported_topic_is_not_steered():
     # Corpus has no relocation policy; the rewriter must not invent a topic.
     history = turns(("user", "Is there a relocation allowance?"))
@@ -140,6 +155,35 @@ def test_llm_result_used_when_available():
     history = turns(("user", "annual leave?"))
     rw = QueryRewriter(llm_fn=lambda p: "Annual leave carry-forward rules")
     assert rw.rewrite("What about carry-forward?", history) == "Annual leave carry-forward rules"
+
+
+def test_llm_normalizes_natural_language_without_history():
+    prompts = []
+
+    def normalize(prompt):
+        prompts.append(prompt)
+        return "remote work: working from home eligibility"
+
+    result = QueryRewriter(llm_fn=normalize).rewrite(
+        "Can I do my job from home a few days a week?", []
+    )
+
+    assert result == "remote work: working from home eligibility"
+    assert "Understand natural-language paraphrases" in prompts[0]
+    assert "remote work" in prompts[0]
+
+
+def test_llm_marks_out_of_scope_query_for_refusal():
+    rw = QueryRewriter(llm_fn=lambda prompt: "OUT_OF_SCOPE")
+
+    assert rw.rewrite("What is the stock price?", []) == "OUT_OF_SCOPE"
+
+
+def test_llm_unknown_topic_result_falls_back_to_original_query():
+    query = "What is the relocation allowance?"
+    rw = QueryRewriter(llm_fn=lambda prompt: "relocation: allowance rules")
+
+    assert rw.rewrite(query, []) == query
 
 
 # ---------------- Citation formatter ----------------
