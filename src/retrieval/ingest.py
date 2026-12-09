@@ -9,7 +9,7 @@ _SECTION_HEADING = re.compile(r"^##\s+([A-Z]{2}-\d{2})\s+[-—–]\s+(.+?)\s*$")
 
 
 def _read_policy(path: Path) -> list[PolicyChunk]:
-    doc_name = path.stem
+    doc_name = path.name
     chunks: list[PolicyChunk] = []
     section_id: str | None = None
     section_title: str | None = None
@@ -32,7 +32,6 @@ def _read_policy(path: Path) -> list[PolicyChunk]:
 
     for line_number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if line.startswith("# ") and not chunks and section_id is None:
-            doc_name = line[2:].strip()
             continue
 
         if line.startswith("## "):
