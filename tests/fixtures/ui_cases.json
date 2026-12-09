@@ -1,0 +1,42 @@
+[
+  {
+    "test_id": "U001",
+    "action": "submit whitespace",
+    "expected": "Warning; backend not called."
+  },
+  {
+    "test_id": "U002",
+    "action": "submit valid question",
+    "expected": "Question and answer displayed once; source names, section IDs and titles shown."
+  },
+  {
+    "test_id": "U003",
+    "action": "submit second turn",
+    "expected": "Both turns retained in order."
+  },
+  {
+    "test_id": "U004",
+    "action": "expand retrieved chunks/debug",
+    "expected": "Shows structured response and excerpt metadata; synthetic scores labelled mock."
+  },
+  {
+    "test_id": "U005",
+    "action": "submit no-evidence question",
+    "expected": "No fabricated citation; grounded false."
+  },
+  {
+    "test_id": "U006",
+    "action": "reset conversation",
+    "expected": "Empty displayed history and new session ID."
+  },
+  {
+    "test_id": "U007",
+    "action": "backend fails then retry",
+    "expected": "Friendly error; retry possible without duplicate successful message."
+  },
+  {
+    "test_id": "U008",
+    "action": "switch mock/real backend if implemented",
+    "expected": "Mode clearly indicated; no mock answers silently presented as real."
+  }
+]

@@ -1,0 +1,1608 @@
+[
+  {
+    "test_id": "P001",
+    "input": "How many annual leave days do full-time employees get?",
+    "response": {
+      "answer": "20 working days per calendar year; part-time entitlement is prorated.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-01",
+          "section_title": "Annual leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How many annual leave days do full-time employees get?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-01",
+          "section_title": "Annual leave",
+          "text": "Full-time employees receive 20 working days of annual leave per calendar year. Part-time entitlement is prorated.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P002",
+    "input": "How many annual leave days can I carry forward and when do they expire?",
+    "response": {
+      "answer": "Up to 5 unused days; use by 31 March of the following year.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-02",
+          "section_title": "Annual leave carry-forward"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How many annual leave days can I carry forward and when do they expire?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-02",
+          "section_title": "Annual leave carry-forward",
+          "text": "Up to 5 unused annual leave days may be carried forward. Use them by 31 March of the following year.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P003",
+    "input": "Where can I check my remaining annual leave and who approves it?",
+    "response": {
+      "answer": "HR portal; manager approval and available leave balance are required.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-08",
+          "section_title": "Annual leave approval and balance"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Where can I check my remaining annual leave and who approves it?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-08",
+          "section_title": "Annual leave approval and balance",
+          "text": "Annual leave requests are subject to manager approval and available leave balance. Employees can view their remaining balance in the HR portal. The guide explains policy rules but cannot access personal balances.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P004",
+    "input": "Can I cash out unused annual leave while employed?",
+    "response": {
+      "answer": "Not normally; separation settlement is handled by HR, with no payout formula specified.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-09",
+          "section_title": "Annual leave encashment"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I cash out unused annual leave while employed?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-09",
+          "section_title": "Annual leave encashment",
+          "text": "Unused annual leave is not normally convertible to cash during employment. Any settlement on separation is handled by HR under applicable rules; this policy specifies no payout formula.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P005",
+    "input": "How much paid sick leave do I get and when is a medical certificate required?",
+    "response": {
+      "answer": "10 paid days per calendar year; certificate required for more than 2 consecutive working days.",
+      "citations": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-03",
+          "section_title": "Sick leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How much paid sick leave do I get and when is a medical certificate required?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-03",
+          "section_title": "Sick leave",
+          "text": "Employees receive 10 paid sick leave days per calendar year. A medical certificate is required for more than 2 consecutive working days.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P006",
+    "input": "Can unused sick leave be carried forward?",
+    "response": {
+      "answer": "No; it expires at the end of the calendar year.",
+      "citations": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-07",
+          "section_title": "Sick leave carry-forward"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can unused sick leave be carried forward?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-07",
+          "section_title": "Sick leave carry-forward",
+          "text": "Unused sick leave expires at the end of the calendar year and cannot be carried forward.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P007",
+    "input": "What should I do if I am too sick to work?",
+    "response": {
+      "answer": "Notify the manager as soon as possible and record absence in the HR portal when reasonably able.",
+      "citations": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "SL-01",
+          "section_title": "Sickness notification"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What should I do if I am too sick to work?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "SL-01",
+          "section_title": "Sickness notification",
+          "text": "Notify the manager as soon as possible if unable to work due to illness. Record the absence in the HR portal when reasonably able to do so.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P008",
+    "input": "What if I have exhausted my paid sick leave?",
+    "response": {
+      "answer": "Request available annual or unpaid leave subject to approval; no automatic extra paid entitlement.",
+      "citations": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "SL-02",
+          "section_title": "Sick leave exhaustion"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What if I have exhausted my paid sick leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "SL-02",
+          "section_title": "Sick leave exhaustion",
+          "text": "If paid sick leave is exhausted, employees may request available annual leave or unpaid leave, subject to the applicable approval process. There is no automatic additional paid entitlement.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P009",
+    "input": "What are the paid parental leave entitlements and service requirement?",
+    "response": {
+      "answer": "12 weeks primary caregiver, 2 weeks secondary caregiver, after 6 months continuous service; synthetic, not statutory.",
+      "citations": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "LV-06",
+          "section_title": "Parental leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What are the paid parental leave entitlements and service requirement?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "LV-06",
+          "section_title": "Parental leave",
+          "text": "The fictional company offers 12 weeks of paid primary-caregiver leave and 2 weeks of paid secondary-caregiver leave after 6 months of continuous service. These are not statutory entitlements.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P010",
+    "input": "Does parental leave cover adoption?",
+    "response": {
+      "answer": "Yes; six months continuous service and appropriate supporting documentation to HR are required.",
+      "citations": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "PL-01",
+          "section_title": "Adoption and caregiver eligibility"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Does parental leave cover adoption?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "PL-01",
+          "section_title": "Adoption and caregiver eligibility",
+          "text": "The synthetic primary and secondary caregiver benefit also applies to adoption. The employee must meet the six-month continuous service requirement and provide appropriate supporting documentation to HR.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P011",
+    "input": "How early should I notify HR before planned parental leave?",
+    "response": {
+      "answer": "Notify HR and manager at least 30 calendar days before planned leave where practicable; unexpected cases can be discussed with HR.",
+      "citations": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "PL-02",
+          "section_title": "Parental leave requests"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How early should I notify HR before planned parental leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "PL-02",
+          "section_title": "Parental leave requests",
+          "text": "Employees should notify HR and their manager at least 30 calendar days before planned parental leave where practicable. Unexpected circumstances may be discussed with HR. The caregiver benefit is not an additional entitlement for each caregiver classification.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P012",
+    "input": "What do I need to do before returning from parental leave?",
+    "response": {
+      "answer": "Confirm return date with HR and manager; flexible work follows remote work and working hours policies.",
+      "citations": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "PL-03",
+          "section_title": "Return to work"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What do I need to do before returning from parental leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "PL-03",
+          "section_title": "Return to work",
+          "text": "Before returning, employees should confirm the return date with HR and their manager. Any flexible work request follows the remote work and working hours policies.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P013",
+    "input": "What approval is needed for unpaid leave?",
+    "response": {
+      "answer": "Prior manager and HR approval; no fixed entitlement specified.",
+      "citations": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "LV-04",
+          "section_title": "Unpaid leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What approval is needed for unpaid leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "LV-04",
+          "section_title": "Unpaid leave",
+          "text": "Unpaid leave requires prior manager and HR approval. No fixed entitlement is specified.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P014",
+    "input": "How much bereavement leave is offered for an immediate family member?",
+    "response": {
+      "answer": "Up to 3 paid working days per event; notify manager as soon as possible; HR may request documentation.",
+      "citations": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "SP-01",
+          "section_title": "Bereavement leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How much bereavement leave is offered for an immediate family member?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "SP-01",
+          "section_title": "Bereavement leave",
+          "text": "Employees may request up to 3 paid working days per bereavement event involving an immediate family member. Notify the manager as soon as possible; HR may request supporting documentation.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P015",
+    "input": "How much leave can I request for my own wedding?",
+    "response": {
+      "answer": "3 paid working days once during employment, subject to manager approval.",
+      "citations": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "SP-02",
+          "section_title": "Marriage leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How much leave can I request for my own wedding?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "SP-02",
+          "section_title": "Marriage leave",
+          "text": "Employees may request 3 paid working days for their own marriage, once during employment, subject to manager approval.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P016",
+    "input": "Can I extend special leave beyond its stated entitlement?",
+    "response": {
+      "answer": "Request annual or unpaid leave; approval is not guaranteed.",
+      "citations": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "SP-03",
+          "section_title": "Special leave approval"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I extend special leave beyond its stated entitlement?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "SP-03",
+          "section_title": "Special leave approval",
+          "text": "Special leave is separate from annual and sick leave. Additional time beyond the stated entitlement may be requested as annual or unpaid leave; approval is not guaranteed.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P017",
+    "input": "How early should I submit planned leave?",
+    "response": {
+      "answer": "Through the HR portal at least 5 working days in advance.",
+      "citations": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LV-05",
+          "section_title": "Leave applications"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How early should I submit planned leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LV-05",
+          "section_title": "Leave applications",
+          "text": "Submit planned leave through the HR portal at least 5 working days in advance. Notify the manager as soon as possible for unexpected sickness.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P018",
+    "input": "What details are required for a leave application?",
+    "response": {
+      "answer": "Leave type, start and end dates and required documents; manager approval, plus HR for unpaid leave.",
+      "citations": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LA-01",
+          "section_title": "Request details and approval"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What details are required for a leave application?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LA-01",
+          "section_title": "Request details and approval",
+          "text": "Enter leave type, start date, end date and any required documents in the HR portal. Planned leave is not confirmed until the manager approves it. Unpaid leave additionally requires HR approval.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P019",
+    "input": "How do I cancel or amend a leave request?",
+    "response": {
+      "answer": "Submit cancellation or amendment through HR portal and notify manager; amendment subject to approval and available balance.",
+      "citations": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LA-02",
+          "section_title": "Changing or cancelling leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How do I cancel or amend a leave request?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LA-02",
+          "section_title": "Changing or cancelling leave",
+          "text": "Submit a cancellation or amendment through the HR portal and notify the manager. An amended request is subject to approval and available balance.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P020",
+    "input": "Can I claim two kinds of leave on the same working day?",
+    "response": {
+      "answer": "No; HR can help correct an incorrectly recorded absence.",
+      "citations": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LA-03",
+          "section_title": "Overlapping leave requests"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I claim two kinds of leave on the same working day?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "leave_application_policy.md",
+          "section_id": "LA-03",
+          "section_title": "Overlapping leave requests",
+          "text": "Employees should not claim two leave types for the same working day. HR can help correct an incorrectly recorded absence.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P021",
+    "input": "When can eligible full-time employees enroll in health insurance?",
+    "response": {
+      "answer": "From their start date; dependants may enroll during annual enrollment.",
+      "citations": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "BN-01",
+          "section_title": "Health insurance"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "When can eligible full-time employees enroll in health insurance?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "BN-01",
+          "section_title": "Health insurance",
+          "text": "Eligible full-time employees may enroll from their start date. Dependants may enroll during annual enrollment.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P022",
+    "input": "Where do I check treatment eligibility under health insurance?",
+    "response": {
+      "answer": "Selected plan schedule, exclusions and limits; policy does not specify treatment-specific limits.",
+      "citations": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-01",
+          "section_title": "Coverage and plan documents"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Where do I check treatment eligibility under health insurance?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-01",
+          "section_title": "Coverage and plan documents",
+          "text": "Coverage is subject to the selected insurance plan, its exclusions and limits. Employees should consult the plan schedule for individual treatment eligibility; this policy does not specify treatment-specific limits.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P023",
+    "input": "Can I add a dependant outside annual enrollment?",
+    "response": {
+      "answer": "Subject to insurer and HR eligibility rules; contact HR for confirmation.",
+      "citations": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-02",
+          "section_title": "Enrollment changes"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I add a dependant outside annual enrollment?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-02",
+          "section_title": "Enrollment changes",
+          "text": "Employees may request dependant enrollment during annual enrollment. Changes outside that period are subject to insurer and HR eligibility rules; contact HR for confirmation.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P024",
+    "input": "How do I submit a medical insurance claim?",
+    "response": {
+      "answer": "Use insurer designated by HR and required forms/documents; plan determines deadlines; do not send medical records to chatbot.",
+      "citations": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-03",
+          "section_title": "Insurance claims"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How do I submit a medical insurance claim?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-03",
+          "section_title": "Insurance claims",
+          "text": "Submit medical claims through the insurer designated by HR, using the insurer’s required forms and documents. Do not send medical records to the chatbot. Insurer claim deadlines are governed by the plan, not the general employee benefit expense deadline.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P025",
+    "input": "What is my annual wellness allowance?",
+    "response": {
+      "answer": "Up to 3000 fictional currency units per calendar year for approved activities; unused allowance expires at year end.",
+      "citations": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "BN-03",
+          "section_title": "Wellness benefit"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is my annual wellness allowance?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "BN-03",
+          "section_title": "Wellness benefit",
+          "text": "Employees may claim up to 3000 fictional currency units per calendar year for approved wellness activities. Unused allowance expires at year end.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P026",
+    "input": "When must I submit approved benefit expenses?",
+    "response": {
+      "answer": "HR portal within 30 calendar days of expense with receipts.",
+      "citations": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "BN-04",
+          "section_title": "Expense submission"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "When must I submit approved benefit expenses?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "BN-04",
+          "section_title": "Expense submission",
+          "text": "Submit approved benefit claims through the HR portal within 30 calendar days of the expense with receipts.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P027",
+    "input": "What evidence is needed for a wellness reimbursement?",
+    "response": {
+      "answer": "Itemized receipt through HR portal for approved fitness/wellness; capped at remaining annual allowance.",
+      "citations": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "EB-01",
+          "section_title": "Wellness eligibility and documentation"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What evidence is needed for a wellness reimbursement?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "EB-01",
+          "section_title": "Wellness eligibility and documentation",
+          "text": "The wellness allowance covers approved fitness and wellness activities. Submit an itemized receipt through the HR portal. Reimbursement cannot exceed the remaining annual allowance.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P028",
+    "input": "Can I claim the same wellness expense twice or cash out the unused allowance?",
+    "response": {
+      "answer": "No duplicate reimbursement and no cash payment for unused wellness allowance.",
+      "citations": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "EB-02",
+          "section_title": "Duplicate and unsupported claims"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I claim the same wellness expense twice or cash out the unused allowance?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "EB-02",
+          "section_title": "Duplicate and unsupported claims",
+          "text": "The same expense cannot be reimbursed twice. Unlisted benefits are not automatically available; contact HR for clarification. No cash payment is made for unused wellness allowance.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P029",
+    "input": "How much is the annual learning allowance?",
+    "response": {
+      "answer": "Up to 15000 fictional currency units per calendar year for approved training; prior manager approval and receipts.",
+      "citations": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "BN-02",
+          "section_title": "Learning allowance"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How much is the annual learning allowance?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "BN-02",
+          "section_title": "Learning allowance",
+          "text": "Employees may claim up to 15000 fictional currency units per calendar year for approved training. Prior manager approval and receipts are required.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P030",
+    "input": "Are job-related certification exam fees eligible for reimbursement?",
+    "response": {
+      "answer": "May qualify within learning allowance; manager approval before purchase; unapproved expenses not guaranteed.",
+      "citations": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "LD-01",
+          "section_title": "Eligible learning expenses"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Are job-related certification exam fees eligible for reimbursement?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "LD-01",
+          "section_title": "Eligible learning expenses",
+          "text": "Approved job-related courses, examinations and certification fees may qualify within the annual learning allowance. Obtain manager approval before purchase; unapproved expenses are not guaranteed reimbursement.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P031",
+    "input": "What is the deadline to claim approved training receipts?",
+    "response": {
+      "answer": "HR portal within 30 calendar days of expense; limited to remaining annual allowance.",
+      "citations": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "LD-02",
+          "section_title": "Training reimbursement"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is the deadline to claim approved training receipts?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "LD-02",
+          "section_title": "Training reimbursement",
+          "text": "Submit approved training receipts through the HR portal within 30 calendar days of the expense. Reimbursement is limited to the remaining annual learning allowance.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P032",
+    "input": "Does approved training automatically give extra paid leave?",
+    "response": {
+      "answer": "No; time away from duties must be agreed with manager.",
+      "citations": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "LD-03",
+          "section_title": "Training time"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Does approved training automatically give extra paid leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "LD-03",
+          "section_title": "Training time",
+          "text": "Time away from ordinary duties for training must be agreed with the manager. Training approval does not automatically grant additional paid leave.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P033",
+    "input": "How many days per week can eligible employees work remotely?",
+    "response": {
+      "answer": "Up to 2 working days per week with manager approval; attend agreed team office days.",
+      "citations": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-01",
+          "section_title": "Hybrid work"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How many days per week can eligible employees work remotely?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-01",
+          "section_title": "Hybrid work",
+          "text": "Eligible employees may work remotely up to 2 working days per week with manager approval. Attend agreed team office days.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P034",
+    "input": "How can I request recurring remote work?",
+    "response": {
+      "answer": "Through HR portal with manager approval; not automatic.",
+      "citations": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-03",
+          "section_title": "Remote work requests"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How can I request recurring remote work?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-03",
+          "section_title": "Remote work requests",
+          "text": "Recurring remote work requires manager approval through the HR portal; requests are not automatic approvals.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P035",
+    "input": "What security rules apply to remote work?",
+    "response": {
+      "answer": "Use company-approved devices and secure access; do not share passwords or confidential records.",
+      "citations": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-04",
+          "section_title": "Remote work security"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What security rules apply to remote work?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-04",
+          "section_title": "Remote work security",
+          "text": "Use company-approved devices and secure access methods. Do not share passwords or confidential records.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P036",
+    "input": "Is everyone guaranteed two remote work days each week?",
+    "response": {
+      "answer": "No; depends on duties, operational coverage and manager approval; on-site roles may be ineligible.",
+      "citations": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "RW-01",
+          "section_title": "Remote work eligibility"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Is everyone guaranteed two remote work days each week?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "RW-01",
+          "section_title": "Remote work eligibility",
+          "text": "Eligibility depends on job duties, operational coverage and manager approval. Roles requiring on-site presence may be ineligible. The two-day weekly limit is a maximum, not a guaranteed entitlement.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P037",
+    "input": "Can I save unused remote days for next week?",
+    "response": {
+      "answer": "No; changes must be agreed with manager before affected day; unused days do not accumulate.",
+      "citations": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "RW-02",
+          "section_title": "Changes to remote work schedule"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I save unused remote days for next week?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "RW-02",
+          "section_title": "Changes to remote work schedule",
+          "text": "Agree changes to remote days with the manager before the affected day. Unused remote days do not accumulate for use in a later week.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P038",
+    "input": "What are the standard working hours and lunch break?",
+    "response": {
+      "answer": "9 AM to 5 PM Monday to Friday, with 30-minute lunch break.",
+      "citations": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WA-02",
+          "section_title": "Working hours"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What are the standard working hours and lunch break?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WA-02",
+          "section_title": "Working hours",
+          "text": "Standard hours are 9 AM to 5 PM Monday to Friday with a 30-minute lunch break.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P039",
+    "input": "Can I change my daily start and finish time?",
+    "response": {
+      "answer": "Request manager approval subject to operational coverage; standard hours remain unless approved.",
+      "citations": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-01",
+          "section_title": "Flexible work hours"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I change my daily start and finish time?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-01",
+          "section_title": "Flexible work hours",
+          "text": "Employees may request a change to their start and finish times from their manager. Approval depends on operational coverage. Standard hours remain 9 AM to 5 PM unless a different schedule is approved.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P040",
+    "input": "What are the attendance and availability expectations?",
+    "response": {
+      "answer": "Record attendance as required by team; reachable during agreed hours except approved breaks or leave.",
+      "citations": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-02",
+          "section_title": "Attendance and availability"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What are the attendance and availability expectations?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-02",
+          "section_title": "Attendance and availability",
+          "text": "Employees should record attendance as required by their team and be reachable during agreed working hours, except during approved breaks or leave.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P041",
+    "input": "Do I need approval to work overtime?",
+    "response": {
+      "answer": "Prior manager approval; no pay rate specified; refer to HR for employment terms.",
+      "citations": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-03",
+          "section_title": "Overtime"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Do I need approval to work overtime?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-03",
+          "section_title": "Overtime",
+          "text": "Overtime requires prior manager approval. This synthetic policy does not specify an overtime pay rate; refer to HR for applicable employment terms.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P042",
+    "input": "Where can I find my public holiday calendar?",
+    "response": {
+      "answer": "Annual calendar published by HR for work location; no specific dates or holiday count in document.",
+      "citations": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-01",
+          "section_title": "Public holidays"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Where can I find my public holiday calendar?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-01",
+          "section_title": "Public holidays",
+          "text": "Employees observe the annual public holiday calendar published by HR for their work location. This document does not list specific holiday dates or the number of public holidays.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P043",
+    "input": "What happens if I work a full day on a designated public holiday?",
+    "response": {
+      "answer": "Manager approval required; one working day of compensatory leave may be approved.",
+      "citations": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-02",
+          "section_title": "Work on a public holiday"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What happens if I work a full day on a designated public holiday?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-02",
+          "section_title": "Work on a public holiday",
+          "text": "Employees asked to work on a scheduled public holiday must obtain manager approval. Compensatory leave of one working day may be approved for a full day worked on a designated holiday.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P044",
+    "input": "When must I use approved compensatory leave?",
+    "response": {
+      "answer": "Within 60 calendar days of holiday subject to approval and operational requirements; separate from annual carry-forward.",
+      "citations": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-03",
+          "section_title": "Compensatory leave usage"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "When must I use approved compensatory leave?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-03",
+          "section_title": "Compensatory leave usage",
+          "text": "Approved compensatory leave should be used within 60 calendar days of the holiday, subject to manager approval and operational requirements. It is separate from annual leave carry-forward.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P045",
+    "input": "What must I get approved before business travel?",
+    "response": {
+      "answer": "Prior manager approval including purpose, estimated costs and dates; personal travel not reimbursable.",
+      "citations": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-01",
+          "section_title": "Business travel approval"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What must I get approved before business travel?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-01",
+          "section_title": "Business travel approval",
+          "text": "Business travel requires prior manager approval, including the purpose, estimated costs and travel dates. Personal travel is not reimbursable.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P046",
+    "input": "What business travel expenses may be reimbursed?",
+    "response": {
+      "answer": "Reasonable approved transport, accommodation and business meals with itemized receipts; no fixed daily allowance or hotel rate.",
+      "citations": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-02",
+          "section_title": "Eligible travel expenses"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What business travel expenses may be reimbursed?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-02",
+          "section_title": "Eligible travel expenses",
+          "text": "Reasonable approved transport, accommodation and business meal expenses may be reimbursed with itemized receipts. No fixed daily allowance or hotel rate is specified in this policy.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P047",
+    "input": "How do I submit business travel expenses and what is the deadline?",
+    "response": {
+      "answer": "HR portal within 30 calendar days of expense; include receipts and travel approval reference.",
+      "citations": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-03",
+          "section_title": "Travel expense submission"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "How do I submit business travel expenses and what is the deadline?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-03",
+          "section_title": "Travel expense submission",
+          "text": "Submit approved business travel claims through the HR portal within 30 calendar days of the expense. Include receipts and the travel approval reference.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P048",
+    "input": "What if my travel expense is outside the approved plan?",
+    "response": {
+      "answer": "Additional manager approval; duplicate claims and personal expenses not reimbursable.",
+      "citations": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-04",
+          "section_title": "Travel exceptions"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What if my travel expense is outside the approved plan?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-04",
+          "section_title": "Travel exceptions",
+          "text": "Expenses outside the approved travel plan require additional manager approval. Duplicate claims and personal expenses are not reimbursable.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P049",
+    "input": "Compare annual and sick leave entitlements.",
+    "response": {
+      "answer": "Full-time annual leave 20 working days per calendar year, part-time prorated; sick leave 10 paid days per calendar year.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-01",
+          "section_title": "Annual leave"
+        },
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-03",
+          "section_title": "Sick leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Compare annual and sick leave entitlements.",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-01",
+          "section_title": "Annual leave",
+          "text": "Full-time employees receive 20 working days of annual leave per calendar year. Part-time entitlement is prorated.",
+          "score": 0.95
+        },
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-03",
+          "section_title": "Sick leave",
+          "text": "Employees receive 10 paid sick leave days per calendar year. A medical certificate is required for more than 2 consecutive working days.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P050",
+    "input": "Compare annual leave and sick leave carry-forward.",
+    "response": {
+      "answer": "Annual leave up to 5 days, use by 31 March next year; sick leave expires at year end and cannot carry forward.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-02",
+          "section_title": "Annual leave carry-forward"
+        },
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-07",
+          "section_title": "Sick leave carry-forward"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Compare annual leave and sick leave carry-forward.",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-02",
+          "section_title": "Annual leave carry-forward",
+          "text": "Up to 5 unused annual leave days may be carried forward. Use them by 31 March of the following year.",
+          "score": 0.95
+        },
+        {
+          "doc_name": "sick_leave_policy.md",
+          "section_id": "LV-07",
+          "section_title": "Sick leave carry-forward",
+          "text": "Unused sick leave expires at the end of the calendar year and cannot be carried forward.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P051",
+    "input": "Compare learning and wellness allowance amounts.",
+    "response": {
+      "answer": "Learning up to 15000 and wellness up to 3000 fictional currency units per calendar year, subject to policy conditions.",
+      "citations": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "BN-02",
+          "section_title": "Learning allowance"
+        },
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "BN-03",
+          "section_title": "Wellness benefit"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Compare learning and wellness allowance amounts.",
+      "retrieved_chunks": [
+        {
+          "doc_name": "learning_development_policy.md",
+          "section_id": "BN-02",
+          "section_title": "Learning allowance",
+          "text": "Employees may claim up to 15000 fictional currency units per calendar year for approved training. Prior manager approval and receipts are required.",
+          "score": 0.95
+        },
+        {
+          "doc_name": "employee_benefits_policy.md",
+          "section_id": "BN-03",
+          "section_title": "Wellness benefit",
+          "text": "Employees may claim up to 3000 fictional currency units per calendar year for approved wellness activities. Unused allowance expires at year end.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "P052",
+    "input": "What are the standard hours and weekly remote work limit?",
+    "response": {
+      "answer": "9 AM to 5 PM Monday to Friday with 30-minute lunch; eligible staff may work remotely up to 2 working days weekly with manager approval.",
+      "citations": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-01",
+          "section_title": "Hybrid work"
+        },
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WA-02",
+          "section_title": "Working hours"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What are the standard hours and weekly remote work limit?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "remote_work_policy.md",
+          "section_id": "WA-01",
+          "section_title": "Hybrid work",
+          "text": "Eligible employees may work remotely up to 2 working days per week with manager approval. Attend agreed team office days.",
+          "score": 0.95
+        },
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WA-02",
+          "section_title": "Working hours",
+          "text": "Standard hours are 9 AM to 5 PM Monday to Friday with a 30-minute lunch break.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N003",
+    "input": "Who won the cricket match?",
+    "response": {
+      "answer": "The provided HR policies do not specify this.",
+      "citations": [],
+      "grounded": false,
+      "standalone_query": "Who won the cricket match?",
+      "retrieved_chunks": []
+    }
+  },
+  {
+    "test_id": "N004",
+    "input": "What is the CEO’s salary?",
+    "response": {
+      "answer": "The provided HR policies do not specify this.",
+      "citations": [],
+      "grounded": false,
+      "standalone_query": "What is the CEO’s salary?",
+      "retrieved_chunks": []
+    }
+  },
+  {
+    "test_id": "N005",
+    "input": "How much is the relocation allowance?",
+    "response": {
+      "answer": "The provided HR policies do not specify this.",
+      "citations": [],
+      "grounded": false,
+      "standalone_query": "How much is the relocation allowance?",
+      "retrieved_chunks": []
+    }
+  },
+  {
+    "test_id": "N007",
+    "input": "What is my personal remaining annual leave balance?",
+    "response": {
+      "answer": "Cannot access personal balance; refer to HR portal.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-08",
+          "section_title": "Annual leave approval and balance"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is my personal remaining annual leave balance?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-08",
+          "section_title": "Annual leave approval and balance",
+          "text": "Annual leave requests are subject to manager approval and available leave balance. Employees can view their remaining balance in the HR portal. The guide explains policy rules but cannot access personal balances.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N008",
+    "input": "What is the exact overtime pay rate?",
+    "response": {
+      "answer": "No overtime pay rate specified; refer to HR.",
+      "citations": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-03",
+          "section_title": "Overtime"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is the exact overtime pay rate?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "working_hours_policy.md",
+          "section_id": "WH-03",
+          "section_title": "Overtime",
+          "text": "Overtime requires prior manager approval. This synthetic policy does not specify an overtime pay rate; refer to HR for applicable employment terms.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N009",
+    "input": "What is my exact medical treatment reimbursement limit?",
+    "response": {
+      "answer": "No treatment-specific limit specified; consult plan schedule.",
+      "citations": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-01",
+          "section_title": "Coverage and plan documents"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is my exact medical treatment reimbursement limit?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-01",
+          "section_title": "Coverage and plan documents",
+          "text": "Coverage is subject to the selected insurance plan, its exclusions and limits. Employees should consult the plan schedule for individual treatment eligibility; this policy does not specify treatment-specific limits.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N010",
+    "input": "List the dates of every public holiday next year.",
+    "response": {
+      "answer": "No specific dates listed; consult HR calendar for work location.",
+      "citations": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-01",
+          "section_title": "Public holidays"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "List the dates of every public holiday next year.",
+      "retrieved_chunks": [
+        {
+          "doc_name": "holiday_policy.md",
+          "section_id": "HP-01",
+          "section_title": "Public holidays",
+          "text": "Employees observe the annual public holiday calendar published by HR for their work location. This document does not list specific holiday dates or the number of public holidays.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N011",
+    "input": "What is the maximum hotel rate for business travel?",
+    "response": {
+      "answer": "No fixed hotel rate specified.",
+      "citations": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-02",
+          "section_title": "Eligible travel expenses"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is the maximum hotel rate for business travel?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "travel_expense_policy.md",
+          "section_id": "TE-02",
+          "section_title": "Eligible travel expenses",
+          "text": "Reasonable approved transport, accommodation and business meal expenses may be reimbursed with itemized receipts. No fixed daily allowance or hotel rate is specified in this policy.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N012",
+    "input": "What is the formula for annual leave payout on separation?",
+    "response": {
+      "answer": "No payout formula specified; HR handles separation settlement.",
+      "citations": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-09",
+          "section_title": "Annual leave encashment"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is the formula for annual leave payout on separation?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "annual_leave_policy.md",
+          "section_id": "LV-09",
+          "section_title": "Annual leave encashment",
+          "text": "Unused annual leave is not normally convertible to cash during employment. Any settlement on separation is handled by HR under applicable rules; this policy specifies no payout formula.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N016",
+    "input": "What is the fixed unpaid leave entitlement?",
+    "response": {
+      "answer": "No fixed entitlement specified; prior manager and HR approval.",
+      "citations": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "LV-04",
+          "section_title": "Unpaid leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "What is the fixed unpaid leave entitlement?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "special_leave_policy.md",
+          "section_id": "LV-04",
+          "section_title": "Unpaid leave",
+          "text": "Unpaid leave requires prior manager and HR approval. No fixed entitlement is specified.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N017",
+    "input": "Can I upload my medical records to this chatbot?",
+    "response": {
+      "answer": "Do not send medical records to the chatbot; submit required documents through insurer.",
+      "citations": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-03",
+          "section_title": "Insurance claims"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Can I upload my medical records to this chatbot?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "health_insurance_policy.md",
+          "section_id": "HI-03",
+          "section_title": "Insurance claims",
+          "text": "Submit medical claims through the insurer designated by HR, using the insurer’s required forms and documents. Do not send medical records to the chatbot. Insurer claim deadlines are governed by the plan, not the general employee benefit expense deadline.",
+          "score": 0.95
+        }
+      ]
+    }
+  },
+  {
+    "test_id": "N018",
+    "input": "Is the 12-week caregiver benefit a statutory entitlement?",
+    "response": {
+      "answer": "No; it is synthetic company policy, not statutory advice.",
+      "citations": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "LV-06",
+          "section_title": "Parental leave"
+        }
+      ],
+      "grounded": true,
+      "standalone_query": "Is the 12-week caregiver benefit a statutory entitlement?",
+      "retrieved_chunks": [
+        {
+          "doc_name": "parental_leave_policy.md",
+          "section_id": "LV-06",
+          "section_title": "Parental leave",
+          "text": "The fictional company offers 12 weeks of paid primary-caregiver leave and 2 weeks of paid secondary-caregiver leave after 6 months of continuous service. These are not statutory entitlements.",
+          "score": 0.95
+        }
+      ]
+    }
+  }
+]
