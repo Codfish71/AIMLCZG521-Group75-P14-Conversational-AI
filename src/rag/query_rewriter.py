@@ -14,19 +14,46 @@ from collections.abc import Callable, Sequence
 
 from src.models.contracts import SessionTurn
 
-# Canonical topic -> surface forms users may type. Keep aligned with the
-# section titles in data/hr_policies/ (Shobhana's corpus).
+# Canonical topic -> surface forms users may type.
+# Aligned with data/hr_policies/ (12 files, see docs/hr_policy_corpus_handover.md).
+# ORDER MATTERS: the first match wins, so specific leave types come before the
+# generic "leave application" topic (e.g. "parental leave request" must map to
+# parental leave, not leave application). Relocation is intentionally absent:
+# the corpus has no relocation policy, so such questions must not be steered.
 TOPIC_SYNONYMS: dict[str, list[str]] = {
-    "annual leave": ["annual leave", "annual leaves", "earned leave", "privilege leave", "vacation"],
-    "sick leave": ["sick leave", "sick leaves", "medical leave"],
-    "parental leave": ["parental leave", "maternity leave", "paternity leave"],
-    "health insurance": ["health insurance", "medical insurance", "mediclaim"],
-    "wellness allowance": ["wellness allowance", "fitness allowance", "gym"],
-    "relocation reimbursement": ["relocation"],
-    "internet reimbursement": ["internet reimbursement", "internet allowance", "broadband"],
-    "remote work": ["remote work", "work from home", "wfh", "hybrid work", "hybrid"],
-    "core hours": ["core hours", "working hours"],
-    "public holidays": ["public holiday", "public holidays", "holiday list"],
+    # annual_leave_policy.md: LV-01, LV-02, LV-08, LV-09
+    "annual leave": ["annual leave", "annual leaves", "earned leave", "privilege leave",
+                     "vacation", "leave encashment", "encash"],
+    # sick_leave_policy.md: LV-03, LV-07, SL-01, SL-02
+    "sick leave": ["sick leave", "sick leaves", "medical leave", "sickness", "sick"],
+    # parental_leave_policy.md: LV-06, PL-01, PL-02, PL-03
+    "parental leave": ["parental leave", "maternity leave", "paternity leave", "maternity",
+                       "paternity", "adoption", "adopt", "caregiver", "return to work"],
+    # special_leave_policy.md: LV-04, SP-01, SP-02, SP-03
+    "special leave": ["special leave", "unpaid leave", "leave without pay", "bereavement",
+                      "marriage leave", "wedding leave"],
+    # holiday_policy.md: HP-01, HP-02, HP-03 (before generic leave: "compensatory leave")
+    "public holidays": ["public holiday", "public holidays", "holiday", "holidays",
+                        "compensatory leave", "comp off", "comp-off"],
+    # leave_application_policy.md: LV-05, LA-01, LA-02, LA-03
+    "leave application": ["leave application", "apply for leave", "leave request",
+                          "cancel leave", "cancel my leave", "change my leave",
+                          "overlapping leave"],
+    # travel_expense_policy.md: TE-01..TE-04 (before insurance: "travel insurance")
+    "travel expense": ["travel expense", "travel expenses", "business travel", "travel",
+                       "trip", "per diem"],
+    # health_insurance_policy.md: BN-01, HI-01, HI-02, HI-03
+    "health insurance": ["health insurance", "medical insurance", "mediclaim", "insurance"],
+    # learning_development_policy.md: BN-02, LD-01, LD-02, LD-03
+    "learning and development": ["learning allowance", "learning and development",
+                                 "training", "course", "courses", "certification"],
+    # employee_benefits_policy.md: BN-03, BN-04, EB-01, EB-02
+    "wellness benefit": ["wellness", "fitness", "gym", "duplicate claim"],
+    # remote_work_policy.md: WA-01, WA-03, WA-04, RW-01, RW-02
+    "remote work": ["remote work", "work from home", "wfh", "hybrid work", "hybrid", "remote"],
+    # working_hours_policy.md: WA-02, WH-01, WH-02, WH-03
+    "working hours": ["working hours", "work hours", "core hours", "flexible hours",
+                      "overtime", "attendance"],
 }
 
 FOLLOW_UP_PREFIXES = re.compile(

@@ -1,5 +1,6 @@
 """Unit tests for session memory, query rewriting and citation formatting.
 Owner: Saiprasad Mundhe. Uses mock PolicyChunks, so no retriever/LLM needed.
+Mock chunks use real section IDs from data/hr_policies/ (handover mapping).
 Run from repo root:  python -m pytest tests/test_memory_rag.py -v
 """
 import pytest
@@ -7,14 +8,14 @@ import pytest
 from src.memory.session_store import SessionStore
 from src.models.contracts import PolicyChunk, SessionTurn
 from src.rag.citation_formatter import CitationFormatter, format_grounded_context
-from src.rag.query_rewriter import QueryRewriter, rewrite_query
+from src.rag.query_rewriter import QueryRewriter, find_topic, rewrite_query
 
 MOCK_CHUNKS = [
-    PolicyChunk(doc_name="leave_policy.md", section_id="Section 1.4",
-                section_title="Leave Carry-Forward",
+    PolicyChunk(doc_name="annual_leave_policy.md", section_id="LV-02",
+                section_title="Annual leave carry-forward",
                 text="Up to 10 unused annual leave days may be carried forward.", score=0.91),
-    PolicyChunk(doc_name="leave_policy.md", section_id="Section 1.1",
-                section_title="Annual Leave",
+    PolicyChunk(doc_name="annual_leave_policy.md", section_id="LV-01",
+                section_title="Annual leave",
                 text="Employees get 24 days of annual leave per year.", score=0.74),
 ]
 
@@ -80,7 +81,7 @@ def test_what_about_follow_up_uses_previous_topic():
 
 def test_pronoun_follow_up_gets_topic_appended():
     history = turns(("user", "Tell me about sick leave"), ("assistant", "12 days."))
-    out = rewrite_query("Can I encash those?", history)
+    out = rewrite_query("Can I carry those forward?", history)
     assert "sick leave" in out
 
 
@@ -100,6 +101,34 @@ def test_topic_switch_uses_latest_topic():
     assert QueryRewriter().rewrite("What about eligibility?", history) == "parental leave eligibility"
 
 
+@pytest.mark.parametrize("first_question, follow_up, expected_topic", [
+    ("How much is the learning allowance?", "What about unused balance?", "learning and development"),
+    ("Do I need approval for business travel?", "What about hotel limits?", "travel expense"),
+    ("How many days of bereavement leave do I get?", "What about approval?", "special leave"),
+    ("How do I apply for leave?", "What about overlapping requests?", "leave application"),
+    ("What happens if I work on a public holiday?", "What about usage rules?", "public holidays"),
+    ("Is overtime paid?", "What about approval?", "working hours"),
+    ("Is there a wellness benefit?", "What about documentation?", "wellness benefit"),
+    ("Can I take leave if I adopt a child?", "What about eligibility?", "parental leave"),
+    ("Can I work from home?", "What about security?", "remote work"),
+    ("How do I file an insurance claim?", "What about enrollment changes?", "health insurance"),
+])
+def test_follow_ups_resolve_for_all_corpus_topics(first_question, follow_up, expected_topic):
+    history = turns(("user", first_question), ("assistant", "..."))
+    assert QueryRewriter().rewrite(follow_up, history).startswith(expected_topic)
+
+
+def test_specific_leave_type_wins_over_leave_application():
+    assert find_topic("How do I submit a parental leave request?") == "parental leave"
+    assert find_topic("Can I get compensatory leave?") == "public holidays"
+
+
+def test_unsupported_topic_is_not_steered():
+    # Corpus has no relocation policy; the rewriter must not invent a topic.
+    history = turns(("user", "Is there a relocation allowance?"))
+    assert QueryRewriter().rewrite("What about the amount?", history) == "What about the amount?"
+
+
 def test_llm_failure_falls_back_to_rules():
     def broken_llm(prompt):
         raise RuntimeError("API down")
@@ -116,8 +145,8 @@ def test_llm_result_used_when_available():
 # ---------------- Citation formatter ----------------
 def test_format_context_has_numbered_sources():
     ctx = CitationFormatter().format_context(MOCK_CHUNKS)
-    assert ctx.startswith("[1] Source: leave_policy.md — Section 1.4: Leave Carry-Forward")
-    assert "[leave_policy.md#Section 1.1]" in ctx
+    assert ctx.startswith("[1] Source: annual_leave_policy.md — LV-02: Annual leave carry-forward")
+    assert "[annual_leave_policy.md#LV-01]" in ctx
     assert format_grounded_context(MOCK_CHUNKS) == ctx
 
 
@@ -134,15 +163,15 @@ def test_max_chars_limits_context_but_keeps_top_chunk():
 
 def test_validate_answer_accepts_retrieved_citation():
     result = CitationFormatter().validate_answer(
-        "You can carry forward 10 days [leave_policy.md#Section 1.4]", MOCK_CHUNKS)
+        "You can carry forward 10 days [annual_leave_policy.md#LV-02]", MOCK_CHUNKS)
     assert result["is_valid"] is True
 
 
 def test_validate_answer_flags_hallucinated_citation():
     result = CitationFormatter().validate_answer(
-        "Stock options vest in 4 years [equity_policy.md#Section 9.9]", MOCK_CHUNKS)
+        "Relocation is paid [relocation_policy.md#RL-01]", MOCK_CHUNKS)
     assert result["is_valid"] is False
-    assert result["invalid_citations"] == ["equity_policy.md#Section 9.9"]
+    assert result["invalid_citations"] == ["relocation_policy.md#RL-01"]
 
 
 def test_validate_answer_flags_missing_citation():
