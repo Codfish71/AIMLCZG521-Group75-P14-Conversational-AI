@@ -1,7 +1,5 @@
 # P14 synthetic HR policy corpus — handover
 
-This is a proposed common assignment dataset, not real HR policy. Review and agree as a team before indexing. AI-assisted draft; disclose assistance and record who actually reviewed, adapted, implemented and tested it.
-
 ## Integration
 
 Only index `data/hr_policies/*.md`. Each document has one H1 and H2 headings formatted `## SECTION-ID — Section title`. Preserve the section ID and title in `PolicyChunk`; use the Markdown filename, including `.md`, for `doc_name`. Do not index this handover or UI test fixtures.

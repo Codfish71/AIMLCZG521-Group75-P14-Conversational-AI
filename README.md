@@ -53,6 +53,20 @@ The **Employee HR Policy Guide** is a stateful, citation-grounded conversational
 [AgentResponse: Answer + Section Citations + Grounding Flag]
 ```
 
+## Core turn API
+
+`PolicyAssistant.handle_turn(session_id, user_query)` reads conversation history,
+rewrites follow-up questions, retrieves policy chunks, and returns an
+`AgentResponse`. Its injected `retriever_fn` accepts a standalone query;
+`memory_store` provides `get_history()` and `append_turn()`. An optional
+`llm_generate(prompt)` receives the strict grounding prompt and formatted
+retrieved context. When no generator is configured, the assistant returns the
+top retrieved passage with its section citation.
+
+Questions that do not match a known policy topic, have no usable retrieved
+context, or produce uncited/invalid model citations receive the standard
+out-of-scope refusal.
+
 ## Retrieval development
 
 The policy retriever stores its ChromaDB index under `data/chroma_db/`. It reuses
