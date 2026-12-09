@@ -105,6 +105,44 @@ class PolicyAssistantTests(unittest.TestCase):
         self.assertTrue(response.grounded)
         self.assertEqual(response.citations[0].section_id, "LA-01")
 
+    def test_natural_language_query_is_normalized_before_retrieval(self):
+        retrieved_queries = []
+        normalizer = lambda prompt: "annual leave: unused days carried into next year"
+
+        def retriever_fn(query):
+            retrieved_queries.append(query)
+            return [ANNUAL_LEAVE_CHUNK]
+
+        assistant = PolicyAssistant(
+            retriever_fn=retriever_fn,
+            query_rewriter=QueryRewriter(llm_fn=normalizer),
+            llm_generate=lambda prompt: (
+                "Up to 10 unused annual leave days may be carried forward "
+                "[annual_leave_policy.md#LV-02]"
+            ),
+        )
+
+        response = assistant.handle_turn(
+            "session-1", "Can I save some of my holiday days for next year?"
+        )
+
+        self.assertEqual(
+            retrieved_queries, ["annual leave: unused days carried into next year"]
+        )
+        self.assertTrue(response.grounded)
+        self.assertEqual(response.citations[0].section_id, "LV-02")
+
+    def test_llm_classified_out_of_scope_query_skips_retrieval(self):
+        assistant = PolicyAssistant(
+            retriever_fn=lambda query: self.fail("retrieval should not run"),
+            query_rewriter=QueryRewriter(llm_fn=lambda prompt: "OUT_OF_SCOPE"),
+        )
+
+        response = assistant.handle_turn("session-1", "What is the stock price?")
+
+        self.assertEqual(response.answer, REFUSAL_MESSAGE)
+        self.assertFalse(response.grounded)
+
     def test_uncited_or_invalid_llm_answers_are_refused(self):
         for generated_answer in (
             "The policy allows 10 days.",

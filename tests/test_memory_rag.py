@@ -157,6 +157,35 @@ def test_llm_result_used_when_available():
     assert rw.rewrite("What about carry-forward?", history) == "Annual leave carry-forward rules"
 
 
+def test_llm_normalizes_natural_language_without_history():
+    prompts = []
+
+    def normalize(prompt):
+        prompts.append(prompt)
+        return "remote work: working from home eligibility"
+
+    result = QueryRewriter(llm_fn=normalize).rewrite(
+        "Can I do my job from home a few days a week?", []
+    )
+
+    assert result == "remote work: working from home eligibility"
+    assert "Understand natural-language paraphrases" in prompts[0]
+    assert "remote work" in prompts[0]
+
+
+def test_llm_marks_out_of_scope_query_for_refusal():
+    rw = QueryRewriter(llm_fn=lambda prompt: "OUT_OF_SCOPE")
+
+    assert rw.rewrite("What is the stock price?", []) == "OUT_OF_SCOPE"
+
+
+def test_llm_unknown_topic_result_falls_back_to_original_query():
+    query = "What is the relocation allowance?"
+    rw = QueryRewriter(llm_fn=lambda prompt: "relocation: allowance rules")
+
+    assert rw.rewrite(query, []) == query
+
+
 # ---------------- Citation formatter ----------------
 def test_format_context_has_numbered_sources():
     ctx = CitationFormatter().format_context(MOCK_CHUNKS)
