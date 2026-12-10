@@ -8,6 +8,7 @@ from unittest.mock import patch
 import chromadb
 
 from src.models.contracts import PolicyChunk
+from src.rag.query_rewriter import QueryRewriter
 from src.retrieval.ingest import ingest_directory
 from src.retrieval.retriever import Retriever, build_index
 
@@ -21,6 +22,8 @@ class PolicyIngestionTests(unittest.TestCase):
         self.assertEqual(annual_leave.doc_name, "annual_leave_policy.md")
         self.assertEqual(annual_leave.section_title, "Annual leave carry-forward")
         self.assertIn("31 March", annual_leave.text)
+        annual_entitlement = next(chunk for chunk in chunks if chunk.section_id == "LV-01")
+        self.assertIn("casual leave (cl)", annual_entitlement.text.lower())
 
     def test_rejects_malformed_section_headings(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -49,6 +52,20 @@ class ChromaRetrieverTests(unittest.TestCase):
         self.assertEqual(results[0].doc_name, "annual_leave_policy.md")
         self.assertEqual(results[0].section_title, "Annual leave carry-forward")
         self.assertGreater(results[0].score, results[1].score)
+
+    def test_casual_leave_queries_retrieve_annual_leave_entitlement(self) -> None:
+        retriever = build_index(client=self.client, collection_name="casual_leave_test")
+
+        for question in ("casual leave", "How many casual leaves can I take at once?"):
+            with self.subTest(question=question):
+                query = QueryRewriter().rewrite(question, [])
+                results = retriever.search(query, top_k=4)
+
+                annual_leave = next(
+                    (chunk for chunk in results if chunk.section_id == "LV-01"), None
+                )
+                self.assertIsNotNone(annual_leave)
+                self.assertIn("casual leave", annual_leave.text.lower())
 
     def test_retrieve_uses_orchestrator_compatible_arguments(self) -> None:
         retriever = build_index(client=self.client, collection_name="orchestrator_test")

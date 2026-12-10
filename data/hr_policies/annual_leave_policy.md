@@ -4,7 +4,7 @@
 
 ## LV-01 — Annual leave
 
-Full-time employees receive 20 working days of annual leave per calendar year. Part-time entitlement is prorated.
+Full-time employees receive 20 working days of annual leave per calendar year. Part-time entitlement is prorated. Annual leave may also be called earned leave (EL), casual leave (CL), or paid time off (PTO). Casual leave refers to short-notice personal use of the annual leave balance; it is not a separate entitlement or additional balance. The annual leave entitlement, approval, and balance rules in this policy apply.
 
 ## LV-02 — Annual leave carry-forward
 

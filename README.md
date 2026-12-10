@@ -65,9 +65,10 @@ top retrieved passage with its section citation.
 
 With Gemini configured, natural-language questions are normalized to one of the
 indexed policy topics before retrieval; out-of-scope questions are refused.
-Without Gemini, topic matching and follow-up rewriting use the built-in
-keyword-based rules. Questions with no usable retrieved context or uncited/
-invalid model citations also receive the standard refusal.
+Without Gemini, built-in topic aliases (for example, casual leave, PTO, or
+vacation days for annual leave) are normalized before retrieval, and follow-up
+rewriting uses conversation history. Questions with no usable retrieved context
+or uncited/invalid model citations also receive the standard refusal.
 
 ## Retrieval development
 

@@ -11,6 +11,7 @@ from src.rag.citation_formatter import CitationFormatter, format_grounded_contex
 from src.rag.query_rewriter import (
     GENERIC_LEAVE_OVERVIEW_QUERY,
     QueryRewriter,
+    expand_hr_synonyms,
     find_topic,
     rewrite_query,
 )
@@ -128,6 +129,45 @@ def test_specific_leave_type_wins_over_leave_application():
     assert find_topic("Can I get compensatory leave?") == "public holidays"
 
 
+@pytest.mark.parametrize(("query", "expected_topic"), [
+    ("Casual leave", "annual leave"),
+    ("How many PTO days can I carry forward?", "annual leave"),
+    ("Can I save my holiday days for next year?", "annual leave"),
+    ("How many sick days do I get?", "sick leave"),
+    ("What is the public holiday calendar?", "public holidays"),
+])
+def test_synonyms_match_the_most_specific_policy_topic(query, expected_topic):
+    assert find_topic(query) == expected_topic
+    rewritten = QueryRewriter().rewrite(query, [])
+    assert rewritten.startswith(f"{expected_topic}:")
+    assert query in rewritten
+
+
+@pytest.mark.parametrize(("query", "expanded_term"), [
+    ("Casual leave", "annual leave casual leave CL"),
+    ("How many casual leaves can I take?", "annual leave casual leave CL"),
+    ("CL", "annual leave casual leave CL"),
+    ("EL", "annual leave earned leave EL"),
+    ("PTO", "annual leave paid time off PTO"),
+])
+def test_hr_synonyms_are_expanded_with_word_boundaries(query, expanded_term):
+    assert expanded_term in expand_hr_synonyms(query)
+
+
+def test_hr_synonym_expansion_does_not_match_inside_other_words():
+    assert expand_hr_synonyms("Please explain employee claims") == (
+        "Please explain employee claims"
+    )
+
+
+def test_known_synonym_overrides_llm_out_of_scope_result():
+    for model_result in ("OUT_OF_SCOPE", "public holidays: casual leave"):
+        rewriter = QueryRewriter(llm_fn=lambda prompt: model_result)
+        rewritten = rewriter.rewrite("Casual leave", [])
+        assert rewritten.startswith("annual leave:")
+        assert "casual leave cl" in rewritten.lower()
+
+
 def test_generic_leave_policy_matches_leave_application():
     assert find_topic("Leave policy") == "leave application"
     assert find_topic("Tell me more about Leave policy") == "leave application"
@@ -171,6 +211,8 @@ def test_llm_normalizes_natural_language_without_history():
     assert result == "remote work: working from home eligibility"
     assert "Understand natural-language paraphrases" in prompts[0]
     assert "remote work" in prompts[0]
+    assert "pto" in prompts[0].lower()
+    assert "Treat \"casual leave\" (CL) as short-notice use of the annual leave balance" in prompts[0]
 
 
 def test_llm_marks_out_of_scope_query_for_refusal():
