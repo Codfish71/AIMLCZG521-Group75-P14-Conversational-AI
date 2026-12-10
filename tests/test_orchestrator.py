@@ -15,6 +15,17 @@ ANNUAL_LEAVE_CHUNK = PolicyChunk(
     text="Up to 10 unused annual leave days may be carried forward.",
 )
 
+ANNUAL_ENTITLEMENT_CHUNK = PolicyChunk(
+    doc_name="annual_leave_policy.md",
+    section_id="LV-01",
+    section_title="Annual leave",
+    text=(
+        "Full-time employees receive 20 working days of annual leave per calendar "
+        "year. Casual leave (CL) is short-notice personal use of the annual leave "
+        "balance, not a separate entitlement."
+    ),
+)
+
 LEAVE_POLICY_CHUNK = PolicyChunk(
     doc_name="leave_application_policy.md",
     section_id="LA-01",
@@ -131,6 +142,25 @@ class PolicyAssistantTests(unittest.TestCase):
         )
         self.assertTrue(response.grounded)
         self.assertEqual(response.citations[0].section_id, "LV-02")
+
+    def test_synonym_query_is_normalized_before_retrieval_without_llm(self):
+        retrieved_queries = []
+
+        def retriever_fn(query):
+            retrieved_queries.append(query)
+            return [ANNUAL_ENTITLEMENT_CHUNK]
+
+        assistant = PolicyAssistant(retriever_fn=retriever_fn)
+
+        response = assistant.handle_turn(
+            "session-1", "How many casual leaves can I take at once?"
+        )
+
+        self.assertEqual(len(retrieved_queries), 1)
+        self.assertIn("annual leave", retrieved_queries[0].lower())
+        self.assertIn("casual leave", retrieved_queries[0].lower())
+        self.assertTrue(response.grounded)
+        self.assertEqual(response.citations[0].section_id, "LV-01")
 
     def test_llm_classified_out_of_scope_query_skips_retrieval(self):
         assistant = PolicyAssistant(
